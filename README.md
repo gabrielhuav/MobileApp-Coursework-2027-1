@@ -40,7 +40,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 </details>
 
 <details>
-<summary><b>EsaulTellez</b></summary>
+<summary><b>EsaulTellez</b> · Freedom Knight · Dojo Jan-Ken-Pon</summary>
 <br>
 
 **[Open my semester portfolio](proyectos/EsaulTellez/README.md)**

@@ -40,7 +40,7 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 </details>
 
 <details>
-<summary><b>EsaulTellez</b></summary>
+<summary><b>EsaulTellez</b> · Freedom Knight · Dojo Jan-Ken-Pon</summary>
 <br>
 
 **[Ver mi portafolio del semestre](proyectos/EsaulTellez/README.md)**
