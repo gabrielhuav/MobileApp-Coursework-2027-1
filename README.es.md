@@ -23,7 +23,7 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 
 ## Catálogo del semestre
 
-**3 portafolios · 6 proyectos.** Despliega una entrega para ver sus proyectos. La ficha completa de cada uno está en [proyectos](proyectos/), en una carpeta por cuenta de GitHub.
+**4 portafolios · 8 proyectos.** Despliega una entrega para ver sus proyectos. La ficha completa de cada uno está en [proyectos](proyectos/), en una carpeta por cuenta de GitHub.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -62,6 +62,20 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 | Proyecto | Qué se entrega | Ficha |
 |---|---|---|
 | EduTycoon | Ciclo día/noche, eventos de decisión, regla de compra, autoguardado y CI (Kotlin y libGDX); 37 pruebas unitarias · [PR integrado #13](https://github.com/gabrielhuav/EDU_Tycoon/pull/13) | [Ver](proyectos/JulioCesarCaballero/README.md) |
+
+</details>
+
+<details>
+<summary><b>jesusGoliat</b> · EduTycoon · Agenda IA</summary>
+<br>
+
+| Proyecto | Qué se entrega | Ficha |
+|---|---|---|
+| EduTycoon | Regla de compra, CI, Instituto Rival con IA, niveles de dificultad y panel de inteligencia (Kotlin y libGDX); 139 pruebas unitarias · [PR #8](https://github.com/gabrielhuav/EDU_Tycoon/pull/8) · [PR #10](https://github.com/gabrielhuav/EDU_Tycoon/pull/10) | [Ver](proyectos/jesusGoliat/edutycoon/README.md) |
+| Agenda IA | Asistente de agenda Android nativo con un agente de OpenAI y function calling; calendario, alarmas, recordatorios y notas; 56 pruebas del agente · [PRs #1–#5](https://github.com/jesusGoliat/Agenda_AI/pulls?q=is%3Apr) | [Ver](proyectos/jesusGoliat/agenda-ia/README.md) |
+
+<a href="https://youtu.be/m8nJje0Y58o"><img src="https://i.ytimg.com/vi/m8nJje0Y58o/mqdefault.jpg" width="200" loading="lazy" alt="Video de EduTycoon"></a>
+<a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="200" loading="lazy" alt="Video de Agenda IA"></a>
 
 </details>
 

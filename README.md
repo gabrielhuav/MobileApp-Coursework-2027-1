@@ -23,7 +23,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 ## Semester portfolio
 
-**3 portfolios · 6 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
+**4 portfolios · 8 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -62,6 +62,20 @@ Course materials and student portfolio for **Native Mobile Application Developme
 | Project | What is submitted | Page |
 |---|---|---|
 | EduTycoon | Day/night cycle, decision events, purchase rule, autosave and CI (Kotlin and libGDX); 37 unit tests · [integrated PR #13](https://github.com/gabrielhuav/EDU_Tycoon/pull/13) | [Open](proyectos/JulioCesarCaballero/README.md) |
+
+</details>
+
+<details>
+<summary><b>jesusGoliat</b> · EduTycoon · Agenda IA</summary>
+<br>
+
+| Project | What is submitted | Page |
+|---|---|---|
+| EduTycoon | Purchase rule, CI, AI rival institute, difficulty levels and intelligence panel (Kotlin and libGDX); 139 unit tests · [PR #8](https://github.com/gabrielhuav/EDU_Tycoon/pull/8) · [PR #10](https://github.com/gabrielhuav/EDU_Tycoon/pull/10) | [Open](proyectos/jesusGoliat/edutycoon/README.md) |
+| Agenda IA | Native Android agenda assistant with an OpenAI function-calling agent; calendar, alarms, reminders and notes; 56 agent tests · [PRs #1–#5](https://github.com/jesusGoliat/Agenda_AI/pulls?q=is%3Apr) | [Open](proyectos/jesusGoliat/agenda-ia/README.md) |
+
+<a href="https://youtu.be/m8nJje0Y58o"><img src="https://i.ytimg.com/vi/m8nJje0Y58o/mqdefault.jpg" width="200" loading="lazy" alt="EduTycoon video"></a>
+<a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="200" loading="lazy" alt="Agenda IA video"></a>
 
 </details>
 
