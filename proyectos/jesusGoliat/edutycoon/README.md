@@ -4,7 +4,7 @@
 
 ## English
 
-**Purpose.** EduTycoon is an isometric Android tycoon game set at the Instituto Politécnico Nacional. The player buys and upgrades campus buildings to attract students and earn income while an optional AI-controlled rival institute competes for the same student market. The submitted version includes the rival difficulty selector, the rival intelligence panel and a deterministic end-of-game rule.
+**Purpose.** EduTycoon is an Android tycoon game set at the Instituto Politécnico Nacional. The player buys and upgrades campus buildings to attract students and earn income while an optional AI-controlled rival institute competes for the same student market. The submitted version includes the rival difficulty selector, the rival intelligence panel and a deterministic end-of-game rule.
 
 **Technology and tested platforms.** Kotlin 2.2 · libGDX 1.14 · KTX · VisUI · gdx-ai · Room/SQLite · Gradle 9.5 / AGP 9.3.1 / JDK 21 · Android minSdk 21, targetSdk 36. Tested on physical devices only: Xiaomi 25062PC34G (Android 16, API 36) and Samsung SM-G998U (Android 14, API 34). No emulator.
 
@@ -43,7 +43,7 @@ echo "sdk.dir=$HOME/Android/Sdk" > local.properties
 
 ## Resumen en español
 
-EduTycoon es un juego tycoon isométrico para Android, hecho en Kotlin y libGDX. El jugador compra y mejora edificios del campus para atraer alumnos, mientras un Instituto Rival controlado por IA compite por el mismo mercado. En esta entrega implementé la regla de compra con pruebas y CI, la documentación de la Entrega 1, el rival con IA (modelo de mercado, máquina de estados con gdx-ai, HUD, migración de Room y pruebas), los niveles de dificultad con panel de inteligencia del rival, el formato de guardado v2 y el simulador de balance. También realicé la QA en dispositivos físicos y la documentación técnica. Es un proyecto de equipo; los créditos completos están en el repositorio. El código está bajo licencia MIT.
+EduTycoon es un juego tycoon para Android, hecho en Kotlin y libGDX. El jugador compra y mejora edificios del campus para atraer alumnos, mientras un Instituto Rival controlado por IA compite por el mismo mercado. En esta entrega implementé la regla de compra con pruebas y CI, la documentación de la Entrega 1, el rival con IA (modelo de mercado, máquina de estados con gdx-ai, HUD, migración de Room y pruebas), los niveles de dificultad con panel de inteligencia del rival, el formato de guardado v2 y el simulador de balance. También realicé la QA en dispositivos físicos y la documentación técnica. Es un proyecto de equipo; los créditos completos están en el repositorio. El código está bajo licencia MIT.
 
 ## Evidencias / Evidence
 

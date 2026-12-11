@@ -77,7 +77,7 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 ![libGDX](https://img.shields.io/badge/libGDX-1.14-E74A45)
 ![Android](https://img.shields.io/badge/Android-API%2021%2B-3DDC84?logo=android&logoColor=white)
 
-Un tycoon de campus isométrico donde un Instituto Rival opcional compite por los alumnos. Mi trabajo:
+Un tycoon de campus donde un Instituto Rival opcional compite por los alumnos. Mi trabajo:
 
 - 🛒 **Regla de compra:** impide comprar o mejorar por encima del saldo disponible, con pruebas unitarias y la CI del equipo.
 - 🤖 **Instituto Rival con IA:** modelo de cuota de mercado, máquina de estados con gdx-ai, HUD, migración de Room y pruebas.

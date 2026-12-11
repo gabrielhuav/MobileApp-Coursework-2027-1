@@ -96,7 +96,7 @@ Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelric
 ![libGDX](https://img.shields.io/badge/libGDX-1.14-E74A45)
 ![Android](https://img.shields.io/badge/Android-API%2021%2B-3DDC84?logo=android&logoColor=white)
 
-An isometric campus tycoon where an optional AI rival competes for students. My work:
+A campus tycoon where an optional AI rival competes for students. My work:
 
 - 🛒 **Purchase rule:** blocks purchases and upgrades above the available balance, with unit tests and the team CI.
 - 🤖 **AI rival institute:** student market-share model, gdx-ai state machine, HUD, Room migration and tests.
