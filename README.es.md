@@ -65,6 +65,29 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 
 </details>
 
+<details>
+<summary><b>Julio-Olascoaga</b> (equipo con <b>DiegoRHA030427</b>, <b>Carlos-Daniel-MM</b> y <b>MiguelCruz10</b>) · Defensa ESCOM · EduTycoon</summary>
+<br>
+
+| Proyecto | Qué se entrega | Ficha |
+|---|---|---|
+| Defensa ESCOM | Juego original de defensa de carriles para Android y PC en Godot 4, hecho desde cero por el equipo: 2 mundos, 12 niveles, 7 cartas, 8 enemigos y 2 jefes (v1.6); prueba cerrada en Google Play · [`Julio-Olascoaga/defensa-escom`](https://github.com/Julio-Olascoaga/defensa-escom) | [Ver](proyectos/Julio-Olascoaga/defensa-escom/README.md) |
+| EduTycoon | Regla de saldo no negativo y decoraciones del campus IPN con bonos de popularidad, huelgas estudiantiles y el asesor Ing. Cárdenas (Kotlin y libGDX); 10 pruebas unitarias · [PR integrado #11](https://github.com/gabrielhuav/EDU_Tycoon/pull/11) | [Ver](proyectos/Julio-Olascoaga/edu-tycoon/README.md) |
+
+**Defensa ESCOM**
+
+<img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.4-combat.png" width="200" loading="lazy" alt="Defensa ESCOM: combate con defensores y enemigos animados">
+<img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-level-select-w2.png" width="200" loading="lazy" alt="Defensa ESCOM: selección de niveles del Mundo 2">
+<img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-boss-phase2.png" width="200" loading="lazy" alt="Defensa ESCOM: jefa del Mundo 2">
+
+**EduTycoon**
+
+<img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/01_entrega1_ejecucion.png" width="260" loading="lazy" alt="EduTycoon: el juego corriendo en Android">
+<img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/02_entrega1_saldo_insuficiente.png" width="260" loading="lazy" alt="EduTycoon: aviso de saldo insuficiente">
+<img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/03_entrega1_evento_fondos_cero.png" width="260" loading="lazy" alt="EduTycoon: un evento de gasto deja los fondos en cero">
+
+</details>
+
 ## Repositorios de cursos y portafolios
 
 | Curso o recurso | Repositorios públicos |

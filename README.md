@@ -84,6 +84,29 @@ Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelric
 
 </details>
 
+<details>
+<summary><b>Julio-Olascoaga</b> (team with <b>DiegoRHA030427</b>, <b>Carlos-Daniel-MM</b> &amp; <b>MiguelCruz10</b>) · Defensa ESCOM · EduTycoon</summary>
+<br>
+
+| Project | What is submitted | Page |
+|---|---|---|
+| Defensa ESCOM | Original lane defense game for Android and PC in Godot 4, built from scratch by the team: 2 worlds, 12 levels, 7 cards, 8 enemies and 2 bosses (v1.6); Google Play closed testing · [`Julio-Olascoaga/defensa-escom`](https://github.com/Julio-Olascoaga/defensa-escom) | [Open](proyectos/Julio-Olascoaga/defensa-escom/README.md) |
+| EduTycoon | Non-negative balance rule and IPN campus decorations with popularity bonuses, student strikes and the Ing. Cárdenas advisor (Kotlin and libGDX); 10 unit tests · [integrated PR #11](https://github.com/gabrielhuav/EDU_Tycoon/pull/11) | [Open](proyectos/Julio-Olascoaga/edu-tycoon/README.md) |
+
+**Defensa ESCOM**
+
+<img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.4-combat.png" width="200" loading="lazy" alt="Defensa ESCOM: combat with animated defenders and enemies">
+<img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-level-select-w2.png" width="200" loading="lazy" alt="Defensa ESCOM: World 2 level select">
+<img src="proyectos/Julio-Olascoaga/defensa-escom/docs/img/v1.6-boss-phase2.png" width="200" loading="lazy" alt="Defensa ESCOM: World 2 boss">
+
+**EduTycoon**
+
+<img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/01_entrega1_ejecucion.png" width="260" loading="lazy" alt="EduTycoon: game running on Android">
+<img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/02_entrega1_saldo_insuficiente.png" width="260" loading="lazy" alt="EduTycoon: insufficient balance warning">
+<img src="proyectos/Julio-Olascoaga/edu-tycoon/docs/img/03_entrega1_evento_fondos_cero.png" width="260" loading="lazy" alt="EduTycoon: expense event leaves the funds at zero">
+
+</details>
+
 ## Course repositories and student portfolios
 
 | Course or resource | Public repositories |
