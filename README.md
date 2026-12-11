@@ -53,16 +53,16 @@ Course materials and student portfolio for **Native Mobile Application Developme
 | Project | Stack | Key Contributions & Upstream PRs | Docs |
 |---|---|---|---|
 | **Gatos vs. Fantasmas** | Godot 4 · GDScript · Android | Original 2D arcade / bullet-heaven game; source code, bilingual docs & screenshots included | [EN](proyectos/DiegxMG/gatos-vs-fantasmas/README.en.md) · [ES](proyectos/DiegxMG/gatos-vs-fantasmas/README.md) |
-| **Freedom Knight** | Godot 4.6.3 · GDScript · ENet | Double-tap sprint (1.5x), blue speed potion (2.2x) with host-authoritative ENet sync, Shadow Guardian & inventory integration · [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2) · [PR #3](https://github.com/gabrielhuav/Freedom-Knight/pull/3) | [EN](proyectos/DiegxMG/freedom-knight/README.en.md) · [ES](proyectos/DiegxMG/freedom-knight/README.md) |
-| **Politécnico Open World** | Kotlin Multiplatform · Compose · Android | Animated green inventory slot selection indicator, combinedClickable keyboard/screen-reader accessibility & locked-slot handling · [PR #175](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/175) | [EN](proyectos/DiegxMG/politecnico-open-world/README.en.md) · [ES](proyectos/DiegxMG/politecnico-open-world/README.md) |
+| **Freedom Knight** | Godot 4.6.3 · GDScript · ENet | Double-tap sprint (`1.5x`), blue speed potion (`2.2x`) with host-authoritative ENet sync, Shadow Guardian & inventory integration · [PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2) · [PR #3](https://github.com/gabrielhuav/Freedom-Knight/pull/3) | [EN](proyectos/DiegxMG/freedom-knight/README.en.md) · [ES](proyectos/DiegxMG/freedom-knight/README.md) |
+| **Politécnico Open World** | Kotlin Multiplatform · Compose · Android | Animated green inventory slot selection indicator, `combinedClickable` keyboard/screen-reader accessibility & locked-slot handling · [PR #175](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/175) | [EN](proyectos/DiegxMG/politecnico-open-world/README.en.md) · [ES](proyectos/DiegxMG/politecnico-open-world/README.md) |
 
 ---
 
 ### 1. Gatos vs. Fantasmas (Original Android Game)
 
-- **Purpose & Mechanics:** 2D *Arcade / Bullet Heaven* mobile game (com.d1egx.gatosvsfantasmas) where a claw-attacking cat protagonist survives escalating waves across a day/night cycle against four color-coded ghost difficulty tiers (**Green**, **Yellow**, **Blue**, **Red**), collecting **XP orbs** and **healing mice** via touch controls and a real-time HUD.
+- **Purpose & Mechanics:** 2D *Arcade / Bullet Heaven* mobile game (`com.d1egx.gatosvsfantasmas`) where a claw-attacking cat protagonist survives escalating waves across a day/night cycle against four color-coded ghost difficulty tiers (**Green**, **Yellow**, **Blue**, **Red**), collecting **XP orbs** and **healing mice** via touch controls and a real-time HUD.
 - **Platforms & Testing:** Verified on Windows (Godot 4 editor) and physical Android devices through Google Play Console closed testing.
-- **Build & Run:** Import proyectos/DiegxMG/gatos-vs-fantasmas/project.godot in Godot Engine 4 and press F5.
+- **Build & Run:** Import `proyectos/DiegxMG/gatos-vs-fantasmas/project.godot` in Godot Engine 4 and press `F5`.
 - **Credits:** Game design, GDScript programming, UI/HUD, and Play Console release by **Diego Mendieta González** ([@DiegxMG](https://github.com/DiegxMG)); protagonist cat and daytime ghost sprite animations by **Sofía Ortega** ([@sofiaortegar01](https://github.com/sofiaortegar01)).
 
 <img src="proyectos/DiegxMG/gatos-vs-fantasmas/docs/img/10-12-26.png" width="220" loading="lazy" alt="Gatos vs. Fantasmas: gameplay 1">
@@ -73,26 +73,39 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 ### 2. Freedom Knight (Upstream Gameplay & Multiplayer Sync)
 
-- **Double-Tap Sprint ([PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2), commit 88288ba):** Implemented a 300 ms input re-engagement window in caballero.gd (1.5x speed multiplier) that cancels on release, attack, or defense; integrated with Shadow Guardian fixes, 12-slot equipment inventory, and Godot 4.6.3 CI (54 local behavioral checks passed; traced from fork [DiegxMG/Freedom-Knight](https://github.com/DiegxMG/Freedom-Knight) Issue #5 / PR #6).
-- **Blue Speed Potion & ENet Sync ([PR #3](https://github.com/gabrielhuav/Freedom-Knight/pull/3), commit 67fd75):** Added collectible blue speed potion (2.2x speed priority over sprint) with host-authoritative validation, persistent NetworkManager RPCs, player-owned pause-aware timers, and duplicate prevention (17 single-player and two-process ENet checks + Ubuntu 24.04 CI passed; traced from fork Issue #7 / PR #8).
+- **Double-Tap Sprint ([PR #2](https://github.com/gabrielhuav/Freedom-Knight/pull/2), commit `88288ba`):** Implemented a `300 ms` input re-engagement window in `caballero.gd` (`1.5x` speed multiplier) that cancels on release, attack, or defense; integrated with Shadow Guardian fixes, 12-slot equipment inventory, and Godot 4.6.3 CI (54 local behavioral checks passed; traced from fork [DiegxMG/Freedom-Knight](https://github.com/DiegxMG/Freedom-Knight) Issue `#5` / PR `#6`).
+- **Blue Speed Potion & ENet Sync ([PR #3](https://github.com/gabrielhuav/Freedom-Knight/pull/3), commit `b67fd75`):** Added collectible blue speed potion (`2.2x` speed priority over sprint) with host-authoritative validation, persistent `NetworkManager` RPCs, player-owned pause-aware timers, and duplicate prevention (17 single-player and two-process ENet checks + Ubuntu 24.04 CI passed; traced from fork Issue `#7` / PR `#8`).
 
-| Video Evidence | File | Description |
-|---|---|---|
-| **Base Speed (Before)** | [VelocidadAntes.mp4](proyectos/DiegxMG/freedom-knight/docs/VelocidadAntes.mp4) | Character movement speed prior to activating sprint or speed potion. |
-| **Double-Tap Sprint (After)** | [VelocidadDespues.mp4](proyectos/DiegxMG/freedom-knight/docs/VelocidadDespues.mp4) | Dynamic 1.5x movement boost triggered via double-tap input (PR #2). |
-| **Blue Speed Potion** | [pocionVelocidad.mp4](proyectos/DiegxMG/freedom-knight/docs/pocionVelocidad.mp4) | Potion spawning, pickup in the environment, and 2.2x speed boost (PR #3). |
+**Video Evidence — Freedom Knight** *(local backups in [`proyectos/DiegxMG/freedom-knight/docs/`](proyectos/DiegxMG/freedom-knight/docs/))*
+
+*Base Speed — Before (`VelocidadAntes.mp4`):*
+
+https://github.com/user-attachments/assets/c5faf6b5-377f-441c-a71b-082254f5ffdc
+
+*Double-Tap Sprint — After (`VelocidadDespues.mp4`, PR #2):*
+
+https://github.com/user-attachments/assets/1ec35952-b907-4e05-be10-a37753ed333b
+
+*Blue Speed Potion (`pocionVelocidad.mp4`, PR #3):*
+
+https://github.com/user-attachments/assets/2efceecb-a104-4906-bef2-f73cdac46cf5
 
 ---
 
 ### 3. Politécnico Open World / POW (Accessible Inventory UI)
 
-- **Contribution ([PR #175](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/175), commit cbe0f8a):** Added animated green background/border selection feedback for unlocked inventory slots (clearing automatically on close/reopen), touch/keyboard/screen-reader support via combinedClickable with localized labels and semantic selected state, and locked-slot/mission-item discard preservation (+214 / -20 lines across 7 files).
-- **Validation:** Passed 415 unit tests (136 app + 279 shared), Detekt static checks, 3 instrumented tests on Pixel 9 (Android 16 / API 36), and manual QA on a physical **Samsung Galaxy S24+** (Android 16 / API 36.1, commit caae27c3).
+- **Contribution ([PR #175](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/175), commit `cbe0f8a`):** Added animated green background/border selection feedback for unlocked inventory slots (clearing automatically on close/reopen), touch/keyboard/screen-reader support via `combinedClickable` with localized labels and semantic `selected` state, and locked-slot/mission-item discard preservation (`+214` / `-20` lines across 7 files).
+- **Validation:** Passed 415 unit tests (`136` app + `279` shared), Detekt static checks, 3 instrumented tests on Pixel 9 (Android 16 / API 36), and manual QA on a physical **Samsung Galaxy S24+** (Android 16 / API 36.1, commit `caae27c3`).
 
-| Video Evidence | File | Description |
-|---|---|---|
-| **Inventory Before** | [invAntes.mp4](proyectos/DiegxMG/politecnico-open-world/docs/invAntes.mp4) | Baseline inventory behavior without visual highlight or semantic selection feedback. |
-| **Inventory After** | [invDespues.mp4](proyectos/DiegxMG/politecnico-open-world/docs/invDespues.mp4) | Animated green slot highlight, reset on close/reopen, and disabled locked slots. |
+**Video Evidence — Politécnico Open World** *(local backups in [`proyectos/DiegxMG/politecnico-open-world/docs/`](proyectos/DiegxMG/politecnico-open-world/docs/))*
+
+*Inventory Selection — Before (`invAntes.mp4`):*
+
+https://github.com/user-attachments/assets/1934be96-1d29-45b8-8065-48626429eb1e
+
+*Inventory Selection — After (`invDespues.mp4`, PR #175):*
+
+https://github.com/user-attachments/assets/17771057-076a-4ba1-a0b7-27d0343727cc
 
 </details>
 
