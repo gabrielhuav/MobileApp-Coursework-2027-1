@@ -66,30 +66,16 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 </details>
 
 <details>
-<summary><b>Alexis177</b> · 🎮 Five Nights at ESCOM · 📅 Agenda IA</summary>
+<summary><b>Alexis177</b> · Five Nights at ESCOM · Agenda IA</summary>
 <br>
 
-### 🎮 Five Nights at ESCOM — Noche 4
+| Proyecto | Qué se entrega | Ficha |
+|---|---|---|
+| Five Nights at ESCOM | Noche 4 en GameMaker con General Tecla, la caja musical y la alucinación TE VEO · [PR #14](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/14) | [Ver](proyectos/Alexis177/five-nights-at-escom/README.md) |
+| Agenda IA | Borrado de eventos desde el calendario y el agente en Android nativo · [PR #6](https://github.com/jesusGoliat/Agenda_AI/pull/6) | [Ver](proyectos/Alexis177/agenda-ia/README.md) |
 
-**Juego de supervivencia en GameMaker** · [Repositorio](https://github.com/gabrielhuav/Five-Nights-at-ESCOM) · [Ficha](proyectos/Alexis177/five-nights-at-escom/README.md)
-
-Agregué la Noche 4, la vista trasera, la caja musical de General Tecla, el susto y la alucinación breve **TE VEO**. [PR #14 de la Noche 4](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/14).
-
-| Captura | Video |
-| :---: | :---: |
-| <img src="proyectos/Alexis177/five-nights-at-escom/docs/img/05-general-tecla-carga-baja.jpg" width="300" loading="lazy" alt="General Tecla se asoma cuando baja la carga de la caja musical"><br><sub>General Tecla con la carga baja</sub> | <a href="https://youtu.be/nCzuX3dvS1w"><img src="https://i.ytimg.com/vi/nCzuX3dvS1w/mqdefault.jpg" width="300" loading="lazy" alt="Ver el video de la Noche 4 en YouTube"></a><br><sub>▶ Ver el video de la Noche 4</sub> |
-
----
-
-### 📅 Agenda IA — Asistente de agenda para Android
-
-**Aplicación nativa de Android con Kotlin y OpenAI** · [Repositorio](https://github.com/jesusGoliat/Agenda_AI) · [Ficha](proyectos/Alexis177/agenda-ia/README.md)
-
-Implementé el borrado de eventos desde la pantalla Calendario y desde el agente. Ambos flujos piden confirmación. [PR #6 de Agenda IA](https://github.com/jesusGoliat/Agenda_AI/pull/6).
-
-| Captura | Video |
-| :---: | :---: |
-| <img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-plan.png" width="135" loading="lazy" alt="Historial del agente de Agenda IA"><br><sub>Historial del agente · captura del equipo</sub> | <a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="300" loading="lazy" alt="Ver el video del equipo de Agenda IA en YouTube"></a><br><sub>▶ Ver el video del equipo</sub> |
+<a href="https://youtu.be/nCzuX3dvS1w"><img src="https://i.ytimg.com/vi/nCzuX3dvS1w/mqdefault.jpg" width="200" loading="lazy" alt="Video de Five Nights at ESCOM"></a>
+<a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="200" loading="lazy" alt="Video de Agenda IA"></a>
 
 </details>
 
