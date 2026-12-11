@@ -51,4 +51,4 @@ EduTycoon es un juego tycoon isométrico para Android, hecho en Kotlin y libGDX.
 |---|---|
 | <img src="docs/img/edutycoon-panel-rival.png" width="400"><br>Rival intelligence panel: difficulty, next decision, money and last actions | |
 
-**Video demo:** PENDING_YOUTUBE_LINK
+**Video demo:** [Edutycon_Avances](https://youtu.be/m8nJje0Y58o)
