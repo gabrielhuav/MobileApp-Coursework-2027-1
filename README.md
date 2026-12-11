@@ -85,13 +85,30 @@ Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelric
 </details>
 
 <details>
-<summary><b>Alexis177</b> · Five Nights at ESCOM · Agenda IA</summary>
+<summary><b>Alexis177</b> · 🎮 Five Nights at ESCOM · 📅 Agenda IA</summary>
 <br>
 
-| Project | What is submitted | Page and video | Screenshot |
-|---|---|---|---|
-| Five Nights at ESCOM | Night 4 in GameMaker with General Tecla, the music box, and the **TE VEO** hallucination | [Project page](proyectos/Alexis177/five-nights-at-escom/README.md) · [YouTube demo](https://youtu.be/nCzuX3dvS1w) | <img src="proyectos/Alexis177/five-nights-at-escom/docs/img/05-general-tecla-carga-baja.jpg" width="200" loading="lazy" alt="General Tecla emerges as the music box runs low"> |
-| Agenda IA | Native Android agenda with calendar-event deletion from the Calendar screen or the agent, both with confirmation | [Project page](proyectos/Alexis177/agenda-ia/README.md) · [Team demo](https://www.youtube.com/watch?v=wlpjtbnskVs) | <img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-plan.png" width="120" loading="lazy" alt="Agenda IA agent plan with three proposed actions"> |
+### 🎮 Five Nights at ESCOM — Night 4
+
+**GameMaker survival game** · [Repository](https://github.com/gabrielhuav/Five-Nights-at-ESCOM) · [Project page](proyectos/Alexis177/five-nights-at-escom/README.md)
+
+I added Night 4, the rear view and General Tecla’s music box, the jumpscare, and the brief **TE VEO** hallucination. [Night 4 PR #14](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/14).
+
+| Screenshot | Video |
+| :---: | :---: |
+| <img src="proyectos/Alexis177/five-nights-at-escom/docs/img/05-general-tecla-carga-baja.jpg" width="300" loading="lazy" alt="General Tecla emerges as the music box runs low"><br><sub>General Tecla at low charge</sub> | <a href="https://youtu.be/nCzuX3dvS1w"><img src="https://i.ytimg.com/vi/nCzuX3dvS1w/mqdefault.jpg" width="300" loading="lazy" alt="Watch the Night 4 video on YouTube"></a><br><sub>▶ Watch the Night 4 video</sub> |
+
+---
+
+### 📅 Agenda IA — Android agenda assistant
+
+**Native Android app with Kotlin and OpenAI** · [Repository](https://github.com/jesusGoliat/Agenda_AI) · [Project page](proyectos/Alexis177/agenda-ia/README.md)
+
+I implemented calendar-event deletion from the Calendar screen and the agent. Both paths ask for confirmation. [Agenda IA PR #6](https://github.com/jesusGoliat/Agenda_AI/pull/6).
+
+| Screenshot | Video |
+| :---: | :---: |
+| <img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-plan.png" width="135" loading="lazy" alt="Agenda IA agent history"><br><sub>Agent history · team screenshot</sub> | <a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="300" loading="lazy" alt="Watch the Agenda IA team demo on YouTube"></a><br><sub>▶ Watch the team demo</sub> |
 
 </details>
 
