@@ -96,7 +96,12 @@ Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelric
 ![libGDX](https://img.shields.io/badge/libGDX-1.14-E74A45)
 ![Android](https://img.shields.io/badge/Android-API%2021%2B-3DDC84?logo=android&logoColor=white)
 
-Purchase rule, CI, AI rival institute, difficulty levels and rival intelligence panel. **139 unit tests**.
+An isometric campus tycoon where an optional AI rival competes for students. My work:
+
+- 🛒 **Purchase rule:** blocks purchases and upgrades above the available balance, with unit tests and the team CI.
+- 🤖 **AI rival institute:** student market-share model, gdx-ai state machine, HUD, Room migration and tests.
+- 🎚️ **Difficulty and intelligence panel:** Easy/Normal/Hard profiles, next-decision panel, action log and balance simulator.
+- 🧪 **Quality:** 139 unit tests and QA on physical Android devices.
 
 | | | |
 |:---:|:---:|:---:|
@@ -117,7 +122,12 @@ Purchase rule, CI, AI rival institute, difficulty levels and rival intelligence 
 ![Room](https://img.shields.io/badge/Room-SQLite-3DDC84?logo=android&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-gpt--4o--mini-412991?logo=openai&logoColor=white)
 
-Creates calendar events, alarms, reminders and notes from one instruction, with a single confirmation. **56 agent tests**.
+One instruction or voice command becomes real actions on the phone. My work:
+
+- 🧠 **Agent:** OpenAI `gpt-4o-mini` with function calling, a visible plan and a single confirmation.
+- 📅 **Phone actions:** calendar events, alarms, reminders, notes, history, voice dictation and read-aloud.
+- 💰 **Cost control:** offline mock mode, token and spending caps, and the API cost shown in the UI.
+- 🧪 **Quality:** 56 agent tests, a test plan and setup documentation.
 
 | | | |
 |:---:|:---:|:---:|

@@ -77,7 +77,12 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 ![libGDX](https://img.shields.io/badge/libGDX-1.14-E74A45)
 ![Android](https://img.shields.io/badge/Android-API%2021%2B-3DDC84?logo=android&logoColor=white)
 
-Regla de compra, CI, Instituto Rival con IA, niveles de dificultad y panel de inteligencia del rival. **139 pruebas unitarias**.
+Un tycoon de campus isométrico donde un Instituto Rival opcional compite por los alumnos. Mi trabajo:
+
+- 🛒 **Regla de compra:** impide comprar o mejorar por encima del saldo disponible, con pruebas unitarias y la CI del equipo.
+- 🤖 **Instituto Rival con IA:** modelo de cuota de mercado, máquina de estados con gdx-ai, HUD, migración de Room y pruebas.
+- 🎚️ **Dificultad y panel de inteligencia:** perfiles Fácil/Normal/Difícil, panel de próxima decisión, bitácora y simulador de balance.
+- 🧪 **Calidad:** 139 pruebas unitarias y QA en dispositivos Android físicos.
 
 | | | |
 |:---:|:---:|:---:|
@@ -98,7 +103,12 @@ Regla de compra, CI, Instituto Rival con IA, niveles de dificultad y panel de in
 ![Room](https://img.shields.io/badge/Room-SQLite-3DDC84?logo=android&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-gpt--4o--mini-412991?logo=openai&logoColor=white)
 
-Crea eventos, alarmas, recordatorios y notas desde una instrucción, con una sola confirmación. **56 pruebas del agente**.
+Una instrucción o comando de voz se convierte en acciones reales en el teléfono. Mi trabajo:
+
+- 🧠 **Agente:** OpenAI `gpt-4o-mini` con function calling, plan visible y una sola confirmación.
+- 📅 **Acciones en el teléfono:** eventos, alarmas, recordatorios, notas, historial, dictado y lectura en voz alta.
+- 💰 **Control de costos:** modo simulado sin red, topes de tokens y gasto, y costo de la API visible en la interfaz.
+- 🧪 **Calidad:** 56 pruebas del agente, plan de pruebas y documentación de instalación.
 
 | | | |
 |:---:|:---:|:---:|
