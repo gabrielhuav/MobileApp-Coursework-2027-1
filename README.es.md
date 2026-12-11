@@ -23,7 +23,7 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 
 ## Catálogo del semestre
 
-**3 portafolios · 6 proyectos.** Despliega una entrega para ver sus proyectos. La ficha completa de cada uno está en [proyectos](proyectos/), en una carpeta por cuenta de GitHub.
+**4 portafolios · 8 proyectos.** Despliega una entrega para ver sus proyectos. La ficha completa de cada uno está en [proyectos](proyectos/), en una carpeta por cuenta de GitHub.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -36,6 +36,17 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 
 <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://i.ytimg.com/vi/Wf9zA7XW_Wg/mqdefault.jpg" width="200" loading="lazy" alt="Video de Freedom Knight"></a>
 <a href="https://youtu.be/FkVBnXNqU3s"><img src="https://i.ytimg.com/vi/FkVBnXNqU3s/mqdefault.jpg" width="200" loading="lazy" alt="Video de Ritmo Descontrolado"></a>
+
+</details>
+
+<details>
+<summary><b>EsaulTellez</b> · Freedom Knight · Dojo Jan-Ken-Pon</summary>
+<br>
+
+**[Ver portafolio del semestre](proyectos/EsaulTellez/README.md)**
+
+- [Dojo Jan-Ken-Pon](proyectos/EsaulTellez/dojo-jan-ken-pon/README.md) · Juego de reflejos para Android con duelos contra CPU, frente a frente y por Wi-Fi.
+- [Freedom Knight](proyectos/EsaulTellez/freedom-knight/README.md) · Vidas y reaparición, puntuación de Arcade e IA de enemigos veteranos. [PR #9](https://github.com/gabrielhuav/Freedom-Knight/pull/9)
 
 </details>
 

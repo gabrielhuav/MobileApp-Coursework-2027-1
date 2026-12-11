@@ -23,7 +23,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 ## Semester portfolio
 
-**3 portfolios · 6 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
+**5 portfolio entries.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -36,6 +36,17 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 <a href="https://youtu.be/Wf9zA7XW_Wg"><img src="https://i.ytimg.com/vi/Wf9zA7XW_Wg/mqdefault.jpg" width="200" loading="lazy" alt="Freedom Knight video"></a>
 <a href="https://youtu.be/FkVBnXNqU3s"><img src="https://i.ytimg.com/vi/FkVBnXNqU3s/mqdefault.jpg" width="200" loading="lazy" alt="Ritmo Descontrolado video"></a>
+
+</details>
+
+<details>
+<summary><b>EsaulTellez</b> · Freedom Knight · Dojo Jan-Ken-Pon</summary>
+<br>
+
+**[Open semester portfolio](proyectos/EsaulTellez/README.md)**
+
+- [Dojo Jan-Ken-Pon](proyectos/EsaulTellez/dojo-jan-ken-pon/README.md) · Android reflex game with solo, shared-screen and Wi-Fi duels.
+- [Freedom Knight](proyectos/EsaulTellez/freedom-knight/README.md) · Lives and respawn, solo Arcade scoring and veteran enemy AI. [PR #9](https://github.com/gabrielhuav/Freedom-Knight/pull/9)
 
 </details>
 
