@@ -1,6 +1,6 @@
 # MobileApp-Coursework-2027-1
 
-\<a href="[https://github.com/gabrielhuav](https://github.com/gabrielhuav)">\<img src="[https://avatars.githubusercontent.com/u/71236850?v=4&s=160](https://avatars.githubusercontent.com/u/71236850?v=4\&s=160)" width="84" height="84" alt="GitHub profile photo of Gabriel Hurtado Avilés">\</a>
+\<a href="[https://github.com/gabrielhuav](https://github.com/gabrielhuav)">\<img src="[https://avatars.githubusercontent.com/u/71236850?v=4\&amp;s=160](https://avatars.githubusercontent.com/u/71236850?v=4\&amp;s=160)" width="84" height="84" alt="GitHub profile photo of Gabriel Hurtado Avilés">\</a>
 
 **Course directed by [M. en C. Gabriel Hurtado Avilés](https://github.com/gabrielhuav)** · IPN · ESCOM
 
@@ -31,6 +31,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 \<details>
 \<summary>\<b>Chieloni\</b> · Freedom Knight · Ritmo Descontrolado\</summary>
+
 \<br>
 
 | Project             | What is submitted                                                                                 | Page                                                    |
@@ -45,6 +46,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 \<details>
 \<summary>\<b>DiegxMG\</b> (Diego Mendieta González) · Gatos vs. Fantasmas · Freedom Knight · POW\</summary>
+
 \<br>
 
 **General semester repository:** [DiegxMG/7CV4Moviles-MendietaGonzalezDiego](https://github.com/DiegxMG/7CV4Moviles-MendietaGonzalezDiego)
@@ -76,7 +78,9 @@ Original 2D arcade / bullet-heaven mobile game developed from scratch in Godot E
 
 \</details>
 
-\<details> \<summary>\<b>Gera120312\</b> · Freedom Knight · POW · Torre Pixel\</summary> \<br>
+\<details> \<summary>\<b>Gera120312\</b> · Freedom Knight · POW · Torre Pixel\</summary>
+
+\<br>
 
 | Project                | What is submitted                                                                                                                                                                              | Page                                                          |
 | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
@@ -84,14 +88,12 @@ Original 2D arcade / bullet-heaven mobile game developed from scratch in Godot E
 | Politécnico Open World | HUD attack-hint fix (Android/KMP) · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161)                                                                                    | [Open](proyectos/Gera120312/politecnico-open-world/README.md) |
 | Torre Pixel            | Individual Flutter and Flame game, source code included                                                                                                                                        | [Open](proyectos/Gera120312/torre-pixel/README.md)            |
 
-\<img src="proyectos/Gera120312/freedom-knight/docs/img/historia_08_guardian_sombras.jpg" width="200" loading="lazy" alt="Freedom Knight: Shadow Guardian">
-\<img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="200" loading="lazy" alt="POW: corrected HUD hint">
-\<img src="proyectos/Gera120312/torre-pixel/docs/img/01_menu.jpg" width="200" loading="lazy" alt="Torre Pixel: main menu">
+\<img src="proyectos/Gera120312/freedom-knight/docs/img/historia_08_guardian_sombras.jpg" width="200" loading="lazy" alt="Freedom Knight: Shadow Guardian"> \<img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="200" loading="lazy" alt="POW: corrected HUD hint"> \<img src="proyectos/Gera120312/torre-pixel/docs/img/01_menu.jpg" width="200" loading="lazy" alt="Torre Pixel: main menu">
 
 \</details>
 
-\<details>
-\<summary>\<b>JulioCesarCaballero\</b> · EduTycoon\</summary>
+\<details> \<summary>\<b>JulioCesarCaballero\</b> · EduTycoon\</summary>
+
 \<br>
 
 | Project   | What is submitted                                                                                                                                                            | Page                                            |
