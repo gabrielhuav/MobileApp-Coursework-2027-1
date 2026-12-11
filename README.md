@@ -23,7 +23,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 ## Semester portfolio
 
-**4 portfolios · 8 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
+**5 portfolio entries.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -40,7 +40,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 </details>
 
 <details>
-<summary><b>Esaul Tellez de la Cruz (EsaulTellez)</b> · Dojo Jan-Ken-Pon · Freedom Knight</summary>
+<summary><b>EsaulTellez</b></summary>
 <br>
 
 **[Open my semester portfolio](proyectos/EsaulTellez/README.md)**

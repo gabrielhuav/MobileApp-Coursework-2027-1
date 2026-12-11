@@ -1,10 +1,13 @@
-# Esaul Tellez de la Cruz · Portafolio DAMN 2027-1
+# EsaulTellez · Desarrollo de Aplicaciones Móviles Nativas
 
-En **Dojo Jan-Ken-Pon** desarrollé un juego Android en el que ganar piedra, papel o tijera solo da la primera ventaja. Todavía hay que alcanzar el martillo antes de que el rival se cubra. En **Freedom Knight** trabajé con un juego de equipo que ya existía. Mis cambios se centraron en qué pasa cuando cae el caballero, cómo se conserva su récord y qué enemigos encuentra al jugar en difícil.
+## Dojo Jan-Ken-Pon
 
-- **[Dojo Jan-Ken-Pon](dojo-jan-ken-pon/README.md)** · Implementación del duelo contra CPU, el modo frente a frente en un teléfono y las partidas por Wi-Fi. La ficha incluye cuatro capturas en Pixel 9 Pro XL, el código fuente y los pasos para ejecutar las 14 pruebas unitarias.
-- **[Freedom Knight](freedom-knight/README.md)** · Primera implementación de vidas, reaparición y fin de partida en mi fork. El marcador de Arcade y la IA veterana se integraron en el repositorio del equipo mediante el [PR #9](https://github.com/gabrielhuav/Freedom-Knight/pull/9). La ficha reúne cuatro capturas de ambas etapas.
+Desarrollé un juego para Android con Kotlin y Jetpack Compose. En cada ronda eliges piedra, papel o tijera. Si ganas, tienes que alcanzar el martillo antes de que tu rival se ponga el casco. Implementé tres formas de jugar: contra la CPU, frente a frente en un teléfono y por Wi-Fi entre dos dispositivos.
 
-## English
+[Ver el juego y sus capturas](dojo-jan-ken-pon/README.md)
 
-I built Dojo Jan-Ken-Pon for Android and contributed to the team's Godot game, Freedom Knight. Each project page identifies my changes, links the exact source revision and includes run instructions and screenshots.
+## Freedom Knight
+
+En este juego de equipo hice que el caballero pudiera perder una vida, reaparecer y volver al menú al agotar sus vidas. Para Arcade añadí el puntaje en pantalla y un récord que se conserva entre partidas. También trabajé en los enemigos de dificultad difícil, incluido el lancero que avisa antes de cargar.
+
+[Ver mis cambios y sus capturas](freedom-knight/README.md) · [Ver el PR integrado](https://github.com/gabrielhuav/Freedom-Knight/pull/9)
