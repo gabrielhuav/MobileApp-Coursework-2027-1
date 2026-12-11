@@ -85,16 +85,48 @@ Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelric
 </details>
 
 <details>
-<summary><b>jesusGoliat</b> · EduTycoon · Agenda IA</summary>
+<summary><b>jesusGoliat</b> · 🎮 EduTycoon · 📅 Agenda IA</summary>
 <br>
 
-| Project | What is submitted | Page |
-|---|---|---|
-| EduTycoon | Purchase rule, CI, AI rival institute, difficulty levels and intelligence panel (Kotlin and libGDX); 139 unit tests · [PR #8](https://github.com/gabrielhuav/EDU_Tycoon/pull/8) · [PR #10](https://github.com/gabrielhuav/EDU_Tycoon/pull/10) | [Open](proyectos/jesusGoliat/edutycoon/README.md) |
-| Agenda IA | Native Android agenda assistant with an OpenAI function-calling agent; calendar, alarms, reminders and notes; 56 agent tests · [PRs #1–#5](https://github.com/jesusGoliat/Agenda_AI/pulls?q=is%3Apr) | [Open](proyectos/jesusGoliat/agenda-ia/README.md) |
+### 🎮 EduTycoon — Campus en ruta
 
-<a href="https://youtu.be/m8nJje0Y58o"><img src="https://i.ytimg.com/vi/m8nJje0Y58o/mqdefault.jpg" width="200" loading="lazy" alt="EduTycoon video"></a>
-<a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="200" loading="lazy" alt="Agenda IA video"></a>
+**Kotlin + libGDX tycoon game for Android** · [Repository](https://github.com/jesusGoliat/EDU_Tycoon) · [Project page](proyectos/jesusGoliat/edutycoon/README.md)
+
+![Kotlin](https://img.shields.io/badge/Kotlin-2.2-7F52FF?logo=kotlin&logoColor=white)
+![libGDX](https://img.shields.io/badge/libGDX-1.14-E74A45)
+![Android](https://img.shields.io/badge/Android-API%2021%2B-3DDC84?logo=android&logoColor=white)
+
+Purchase rule, CI, AI rival institute, difficulty levels and rival intelligence panel. **139 unit tests**.
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-victoria.png" width="250" loading="lazy" alt="EduTycoon victory"><br><sub>🏆 Victory</sub> | <img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-panel-rival.png" width="250" loading="lazy" alt="EduTycoon rival panel"><br><sub>🤖 Rival intelligence panel</sub> | <img src="proyectos/jesusGoliat/edutycoon/docs/img/edutycoon-estadisticas.png" width="250" loading="lazy" alt="EduTycoon market share"><br><sub>📊 Market share</sub> |
+
+<p align="center">
+<a href="https://youtu.be/m8nJje0Y58o"><img src="https://i.ytimg.com/vi/m8nJje0Y58o/mqdefault.jpg" width="420" loading="lazy" alt="EduTycoon video demo"></a><br>
+<sub>▶ Watch the EduTycoon demo</sub>
+</p>
+
+---
+
+### 📅 Agenda IA — Asistente de agenda con IA
+
+**Native Android assistant with OpenAI function calling** · [Repository](https://github.com/jesusGoliat/Agenda_AI) · [Project page](proyectos/jesusGoliat/agenda-ia/README.md)
+
+![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white)
+![Room](https://img.shields.io/badge/Room-SQLite-3DDC84?logo=android&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-gpt--4o--mini-412991?logo=openai&logoColor=white)
+
+Creates calendar events, alarms, reminders and notes from one instruction, with a single confirmation. **56 agent tests**.
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-plan.png" width="170" loading="lazy" alt="Agenda IA plan"><br><sub>✅ One-confirmation plan</sub> | <img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-recordatorio.png" width="170" loading="lazy" alt="Agenda IA reminder"><br><sub>⏰ Reminder</sub> | <img src="proyectos/jesusGoliat/agenda-ia/docs/img/agenda-historial.png" width="170" loading="lazy" alt="Agenda IA history"><br><sub>🕘 Agent history</sub> |
+
+<p align="center">
+<a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="420" loading="lazy" alt="Agenda IA video demo"></a><br>
+<sub>▶ Watch the Agenda IA demo</sub>
+</p>
 
 </details>
 
