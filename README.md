@@ -65,6 +65,25 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 </details>
 
+<details>
+<summary><b>LEXI: Práctica Dual</b> · NyaSanchez · Angelricardotgc · GoldPanter21 · Lexi · POW</summary>
+<br>
+
+Team portfolio for **Lexi**, a native Android Spanish–English vocabulary game (Kotlin + Jetpack Compose, Room) in a Google Play closed test, plus each member's contributions to **Politécnico Open World**.
+
+| Member | Project | What is submitted | Page |
+|---|---|---|---|
+| **NyaSanchez** | Lexi | Initial development: repository, Android project, navigation, first 30 bilingual entries, game engine, practice and result screens, Room persistence · direct board input [PR #10](https://github.com/NyaSanchez/lexi-android/pull/10) · Delivery 2 record [PR #15](https://github.com/NyaSanchez/lexi-android/pull/15) · vocabulary and accessibility audit [PR #19](https://github.com/NyaSanchez/lexi-android/pull/19) | [Open](proyectos/NyaSanchez/lexi-android/README.md) |
+| | Politécnico Open World | Multimedia gallery (Android) [PR #171](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/171) · unified Collectibles gallery with search and zoom viewer (KMP) [PR #184](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/184) · 26 PR reviews | [Open](proyectos/NyaSanchez/PolitecnicoOpenWorld/README.md) |
+| **Angelricardotgc** | Lexi | Vocabulary expanded to 100 words with practice resume [PR #2](https://github.com/NyaSanchez/lexi-android/pull/2) · CEFR level selector with 70 % unlock rule [PR #13](https://github.com/NyaSanchez/lexi-android/pull/13) · Review screen [PR #18](https://github.com/NyaSanchez/lexi-android/pull/18) · tester manual [PR #9](https://github.com/NyaSanchez/lexi-android/pull/9) | [Open](proyectos/Angelricardotgc/lexi-android/README.md) |
+| | Politécnico Open World | Llorona victory sound [PR #173](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/173) · Charro Negro voices [PR #188](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/188) · QA reviews | [Open](proyectos/Angelricardotgc/politecnico-open-world/README.md) |
+| **GoldPanter21** | Lexi | Daily goal and streak · onboarding tutorial [PR #14](https://github.com/NyaSanchez/lexi-android/pull/14) · selector-handle fix in [PR #10](https://github.com/NyaSanchez/lexi-android/pull/10) · contributors screen · privacy policy · Google Play closed-test releases 0.1.0 and 0.2.0 · QA reviews | [Open](proyectos/GoldPanter21/lexi/README.md) |
+| | Politécnico Open World | Robot Estudiantx voices and subtitles [PR #169](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/169) · La Tzitzimime voices and subtitles [PR #183](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/183) | [Open](proyectos/GoldPanter21/politecnico-open-world/README.md) |
+
+Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelricardotgc)](https://youtu.be/FmPemoPHijw) · Lexi and POW demos in each member's `docs/` folder.
+
+</details>
+
 ## Course repositories and student portfolios
 
 | Course or resource | Public repositories |
