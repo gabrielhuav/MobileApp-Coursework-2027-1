@@ -23,7 +23,7 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 
 ## Catálogo del semestre
 
-**3 portafolios · 6 proyectos.** Despliega una entrega para ver sus proyectos. La ficha completa de cada uno está en [proyectos](proyectos/), en una carpeta por cuenta de GitHub.
+**4 portafolios individuales · 8 proyectos.** Despliega una entrega para ver sus proyectos. La ficha completa de cada uno está en [proyectos](proyectos/), en una carpeta por cuenta de GitHub.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -62,6 +62,17 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 | Proyecto | Qué se entrega | Ficha |
 |---|---|---|
 | EduTycoon | Ciclo día/noche, eventos de decisión, regla de compra, autoguardado y CI (Kotlin y libGDX); 37 pruebas unitarias · [PR integrado #13](https://github.com/gabrielhuav/EDU_Tycoon/pull/13) | [Ver](proyectos/JulioCesarCaballero/README.md) |
+
+</details>
+
+<details>
+<summary><b>Alexis177</b> · Five Nights at ESCOM · Agenda IA</summary>
+<br>
+
+| Proyecto | Qué se entrega | Ficha y video | Captura |
+|---|---|---|---|
+| Five Nights at ESCOM | Noche 4 en GameMaker con General Tecla, la caja musical y la alucinación **TE VEO** | [Ficha del proyecto](proyectos/Alexis177/five-nights-at-escom/README.md) · [Video en YouTube](https://youtu.be/nCzuX3dvS1w) | <img src="proyectos/Alexis177/five-nights-at-escom/docs/img/05-general-tecla-carga-baja.jpg" width="200" loading="lazy" alt="General Tecla se asoma cuando baja la carga de la caja musical"> |
+| Agenda IA | Agenda nativa de Android con borrado de eventos desde la pantalla Calendario o el agente, ambos con confirmación | [Ficha del proyecto](proyectos/Alexis177/agenda-ia/README.md) · [Video del equipo](https://www.youtube.com/watch?v=wlpjtbnskVs) | <img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-plan.png" width="120" loading="lazy" alt="Plan del agente de Agenda IA con tres acciones propuestas"> |
 
 </details>
 

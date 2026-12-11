@@ -23,7 +23,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 ## Semester portfolio
 
-**3 portfolios · 6 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
+**4 individual portfolios · 8 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -81,6 +81,17 @@ Team portfolio for **Lexi**, a native Android Spanish–English vocabulary game 
 | | Politécnico Open World | Robot Estudiantx voices and subtitles [PR #169](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/169) · La Tzitzimime voices and subtitles [PR #183](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/183) | [Open](proyectos/GoldPanter21/politecnico-open-world/README.md) |
 
 Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelricardotgc)](https://youtu.be/FmPemoPHijw) · Lexi and POW demos in each member's `docs/` folder.
+
+</details>
+
+<details>
+<summary><b>Alexis177</b> · Five Nights at ESCOM · Agenda IA</summary>
+<br>
+
+| Project | What is submitted | Page and video | Screenshot |
+|---|---|---|---|
+| Five Nights at ESCOM | Night 4 in GameMaker with General Tecla, the music box, and the **TE VEO** hallucination | [Project page](proyectos/Alexis177/five-nights-at-escom/README.md) · [YouTube demo](https://youtu.be/nCzuX3dvS1w) | <img src="proyectos/Alexis177/five-nights-at-escom/docs/img/05-general-tecla-carga-baja.jpg" width="200" loading="lazy" alt="General Tecla emerges as the music box runs low"> |
+| Agenda IA | Native Android agenda with calendar-event deletion from the Calendar screen or the agent, both with confirmation | [Project page](proyectos/Alexis177/agenda-ia/README.md) · [Team demo](https://www.youtube.com/watch?v=wlpjtbnskVs) | <img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-plan.png" width="120" loading="lazy" alt="Agenda IA agent plan with three proposed actions"> |
 
 </details>
 
