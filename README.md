@@ -43,7 +43,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 <summary><b>EsaulTellez</b> · Freedom Knight · Dojo Jan-Ken-Pon</summary>
 <br>
 
-**[Open my semester portfolio](proyectos/EsaulTellez/README.md)**
+**[Open semester portfolio](proyectos/EsaulTellez/README.md)**
 
 - [Dojo Jan-Ken-Pon](proyectos/EsaulTellez/dojo-jan-ken-pon/README.md) · Android reflex game with solo, shared-screen and Wi-Fi duels.
 - [Freedom Knight](proyectos/EsaulTellez/freedom-knight/README.md) · Lives and respawn, solo Arcade scoring and veteran enemy AI. [PR #9](https://github.com/gabrielhuav/Freedom-Knight/pull/9)

@@ -2,13 +2,13 @@
 
 ## Español
 
-Desarrollé este juego de reflejos para Android con Kotlin y Jetpack Compose. Cada ronda empieza con piedra, papel o tijera. Quien gana debe tocar el martillo antes de que su rival toque el casco. Se puede jugar contra seis personajes, frente a frente en un teléfono o desde dos teléfonos conectados a la misma red.
+Dojo Jan-Ken-Pon es un juego de reflejos para Android desarrollado con Kotlin y Jetpack Compose. Cada ronda empieza con piedra, papel o tijera. Quien gana debe tocar el martillo antes de que su rival toque el casco. Se puede jugar contra seis personajes, frente a frente en un teléfono o desde dos teléfonos conectados a la misma red.
 
-### Mis aportaciones
+### Implementación de EsaulTellez
 
-- Implementé las reglas del duelo, la CPU, la pantalla dividida y el modo LAN. [Implementación inicial](https://github.com/EsaulTellez/juego-moviles/commit/ee8bb84fa542b325035df53d033fed233578b38e)
-- Dibujé el tatami en primera persona con Compose Canvas y animé las manos y los golpes. Después separé la elección de la mano y la del objeto para que cada decisión tuviera su propio tiempo. [Interfaz y animaciones](https://github.com/EsaulTellez/juego-moviles/commit/fc6f6edec614cfef6b956e7041586ab629d29a3f) · [Ajuste de las rondas](https://github.com/EsaulTellez/juego-moviles/commit/86eddbc5ee9373517b9c2ce206cac598c4ab6160)
-- Ajusté los reflejos de cada rival y documenté las reglas y la instalación. Charanko da más tiempo para aprender cuándo cambiar de la mano al objeto. [Guía de ejecución](https://github.com/EsaulTellez/juego-moviles/commit/5bce77a59498c60aa2c8251fa953cc1a16ae23f8) · [Versión entregada y capturas](https://github.com/EsaulTellez/juego-moviles/tree/7afe3ba579287cfdb84c22a02e80605d8f989ec8)
+- El motor de duelo admite tres modos de juego: contra la CPU, en pantalla dividida y por red local. [Implementación inicial](https://github.com/EsaulTellez/juego-moviles/commit/ee8bb84fa542b325035df53d033fed233578b38e)
+- Compose Canvas dibuja el tatami y anima las manos y los golpes. Cada ronda tiene una fase para elegir la mano y otra para alcanzar el objeto. [Interfaz y animaciones](https://github.com/EsaulTellez/juego-moviles/commit/fc6f6edec614cfef6b956e7041586ab629d29a3f) · [Ajuste de las rondas](https://github.com/EsaulTellez/juego-moviles/commit/86eddbc5ee9373517b9c2ce206cac598c4ab6160)
+- Cada rival tiene su propio tiempo de reacción. Charanko da más tiempo para aprender cuándo cambiar de la mano al objeto. [Guía de ejecución](https://github.com/EsaulTellez/juego-moviles/commit/5bce77a59498c60aa2c8251fa953cc1a16ae23f8) · [Versión entregada y capturas](https://github.com/EsaulTellez/juego-moviles/tree/7afe3ba579287cfdb84c22a02e80605d8f989ec8)
 
 El juego toma como referencia el duelo del OVA 4 de *One Punch Man*. Los personajes pertenecen a la obra original. [Repositorio del proyecto](https://github.com/EsaulTellez/juego-moviles)
 
@@ -30,7 +30,9 @@ La compilación de depuración terminó correctamente y pasaron las 14 pruebas u
 
 ## English
 
-I built this Kotlin and Jetpack Compose reflex game for Android. A rock-paper-scissors win gives the attacker a chance to grab the hammer before the defender reaches the helmet. The game supports solo play, two players sharing a screen and local Wi-Fi play. Use the commands above with JDK 17 and Android SDK 36, launch the app on API 26 or later and select Charanko for a slower first duel. The debug build and all 14 unit tests passed. The screenshots come from a Pixel 9 Pro XL. Two-device LAN play was outside this verification.
+Dojo Jan-Ken-Pon is an Android reflex game built with Kotlin and Jetpack Compose. A rock-paper-scissors win gives the attacker a chance to grab the hammer before the defender reaches the helmet. The game supports solo play, two players sharing a screen and local Wi-Fi play. Use the commands above with JDK 17 and Android SDK 36, launch the app on API 26 or later and select Charanko for a slower first duel. The debug build and all 14 unit tests passed. The screenshots come from a Pixel 9 Pro XL. Two-device LAN play was outside this verification.
+
+[Video de Dojo Jan-Ken-Pon](https://youtube.com/shorts/aIKvy5dolZA)
 
 ## Capturas / Screenshots
 

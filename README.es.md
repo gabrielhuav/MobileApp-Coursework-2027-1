@@ -43,7 +43,7 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 <summary><b>EsaulTellez</b> · Freedom Knight · Dojo Jan-Ken-Pon</summary>
 <br>
 
-**[Ver mi portafolio del semestre](proyectos/EsaulTellez/README.md)**
+**[Ver portafolio del semestre](proyectos/EsaulTellez/README.md)**
 
 - [Dojo Jan-Ken-Pon](proyectos/EsaulTellez/dojo-jan-ken-pon/README.md) · Juego de reflejos para Android con duelos contra CPU, frente a frente y por Wi-Fi.
 - [Freedom Knight](proyectos/EsaulTellez/freedom-knight/README.md) · Vidas y reaparición, puntuación de Arcade e IA de enemigos veteranos. [PR #9](https://github.com/gabrielhuav/Freedom-Knight/pull/9)
