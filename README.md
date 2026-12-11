@@ -23,7 +23,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 ## Semester portfolio
 
-**3 portfolios · 6 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
+**4 portfolios · 8 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -62,6 +62,21 @@ Course materials and student portfolio for **Native Mobile Application Developme
 | Project | What is submitted | Page |
 |---|---|---|
 | EduTycoon | Day/night cycle, decision events, purchase rule, autosave and CI (Kotlin and libGDX); 37 unit tests · [integrated PR #13](https://github.com/gabrielhuav/EDU_Tycoon/pull/13) | [Open](proyectos/JulioCesarCaballero/README.md) |
+
+</details>
+
+<details>
+<summary><b>IanRey692</b> (team with <b>TheMike54</b> &amp; <b>VictorMoreno-Code</b>) · El Paso Final · Five Nights at ESCOM</summary>
+<br>
+
+| Project | What is submitted | Page |
+|---|---|---|
+| El Paso Final | Original 2D metroidvania for Android in Godot 4.7.2 (La Celda, full Las Raíces zone, enemies, menus, touch editor, automated validation, Google Play Alpha) · [`TheMike54/el-paso-final`](https://github.com/TheMike54/el-paso-final) | [Open](proyectos/IanRey692/el-paso-final/README.md) |
+| Five Nights at ESCOM | Audit, Options panel, Night Office and Night 3: the Operator (GameMaker LTS 2026) · [PR #5](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/5) · [PR #6](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/6) · [PR #11](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/11) · [PR #12](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/12) | [Open](proyectos/IanRey692/five-nights-at-escom/README.md) |
+
+<img src="https://raw.githubusercontent.com/gabrielhuav/Five-Nights-at-ESCOM/main/docs/capturas/noche3/despues-cam13.jpg" width="200" loading="lazy" alt="Five Nights at ESCOM: Operator on CAM 13">
+<img src="https://raw.githubusercontent.com/gabrielhuav/Five-Nights-at-ESCOM/main/docs/capturas/noche3/nuevo-aturdimiento.jpg" width="200" loading="lazy" alt="Five Nights at ESCOM: stun scare">
+<img src="https://raw.githubusercontent.com/gabrielhuav/Five-Nights-at-ESCOM/main/docs/capturas/oficina-noche/despues-monitor.jpg" width="200" loading="lazy" alt="Five Nights at ESCOM: night office terminal">
 
 </details>
 

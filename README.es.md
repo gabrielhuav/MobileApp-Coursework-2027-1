@@ -23,7 +23,7 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 
 ## Catálogo del semestre
 
-**3 portafolios · 6 proyectos.** Despliega una entrega para ver sus proyectos. La ficha completa de cada uno está en [proyectos](proyectos/), en una carpeta por cuenta de GitHub.
+**4 portafolios · 8 proyectos.** Despliega una entrega para ver sus proyectos. La ficha completa de cada uno está en [proyectos](proyectos/), en una carpeta por cuenta de GitHub.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -62,6 +62,21 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 | Proyecto | Qué se entrega | Ficha |
 |---|---|---|
 | EduTycoon | Ciclo día/noche, eventos de decisión, regla de compra, autoguardado y CI (Kotlin y libGDX); 37 pruebas unitarias · [PR integrado #13](https://github.com/gabrielhuav/EDU_Tycoon/pull/13) | [Ver](proyectos/JulioCesarCaballero/README.md) |
+
+</details>
+
+<details>
+<summary><b>IanRey692</b> (equipo con <b>TheMike54</b> y <b>VictorMoreno-Code</b>) · El Paso Final · Five Nights at ESCOM</summary>
+<br>
+
+| Proyecto | Qué se entrega | Ficha |
+|---|---|---|
+| El Paso Final | Metroidvania 2D original para Android en Godot 4.7.2 (La Celda, zona completa Las Raíces, enemigos, menús, editor táctil, validación automatizada y prueba cerrada Alpha en Google Play) · [`TheMike54/el-paso-final`](https://github.com/TheMike54/el-paso-final) | [Ver](proyectos/IanRey692/el-paso-final/README.es.md) |
+| Five Nights at ESCOM | Auditoría, Panel de Opciones, Oficina de noche y Noche 3: La Operadora (GameMaker LTS 2026) · [PR #5](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/5) · [PR #6](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/6) · [PR #11](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/11) · [PR #12](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/12) | [Ver](proyectos/IanRey692/five-nights-at-escom/README.es.md) |
+
+<img src="https://raw.githubusercontent.com/gabrielhuav/Five-Nights-at-ESCOM/main/docs/capturas/noche3/despues-cam13.jpg" width="200" loading="lazy" alt="Five Nights at ESCOM: La Operadora en CAM 13">
+<img src="https://raw.githubusercontent.com/gabrielhuav/Five-Nights-at-ESCOM/main/docs/capturas/noche3/nuevo-aturdimiento.jpg" width="200" loading="lazy" alt="Five Nights at ESCOM: susto de aturdimiento">
+<img src="https://raw.githubusercontent.com/gabrielhuav/Five-Nights-at-ESCOM/main/docs/capturas/oficina-noche/despues-monitor.jpg" width="200" loading="lazy" alt="Five Nights at ESCOM: terminal de la oficina nocturna">
 
 </details>
 
