@@ -18,6 +18,13 @@
 ▶️ [Watch the demo on YouTube](https://youtu.be/moZpKvzN_bs). It shows the day/night cycle, decision events, purchase rule, autosave and CI running in the game.
 
 ---
+### 🎬 Demo video
+
+[![EduTycoon demo: day/night cycle, decision events and CI](https://img.youtube.com/vi/moZpKvzN_bs/hqdefault.jpg)](https://youtu.be/moZpKvzN_bs)
+
+▶️ [Watch the demo on YouTube](https://youtu.be/moZpKvzN_bs): the day/night cycle, decision events, purchase rule, autosave and CI running in the game.
+
+---
 
 ## Highlights
 
@@ -101,5 +108,4 @@ flowchart LR
 En **EduTycoon**, un juego tycoon para Android publicado en prueba cerrada de Google Play, diseñé y entregué el **ciclo día/noche** con economía nocturna y resumen diario, el **motor de eventos de decisión**, la **regla de compra**, el **autoguardado** y el **pipeline de CI**. Escribí **37 pruebas unitarias** para estos sistemas. También fui el **integrador del equipo**: revisé y fusioné los PR de mis compañeros y entregué el PR integrado de la Entrega 3 al repositorio del curso.
 
 ## Credits
-
-Team: Manuel Aragón Martínez ([@ManuelAAM](https://github.com/ManuelAAM)), Brandon Velázquez Beltrán ([@BrandonVel47](https://github.com/BrandonVel47)) and María Guadalupe Hernández Alvirde. The original game is by Emmanuel Juárez Palma ([MIT](https://github.com/EmmanuelJuarez14/EDU_Tycoon)). Course integration and releases by M. en C. Gabriel Hurtado Avilés. Source: [gabrielhuav/EDU_Tycoon@a7a0a52](https://github.com/gabrielhuav/EDU_Tycoon/tree/a7a0a52e7223430bf05384aa848ce15720ce9a2a).
+ Course integration and releases by M. en C. Gabriel Hurtado Avilés. Source: [gabrielhuav/EDU_Tycoon@a7a0a52](https://github.com/gabrielhuav/EDU_Tycoon/tree/a7a0a52e7223430bf05384aa848ce15720ce9a2a).
