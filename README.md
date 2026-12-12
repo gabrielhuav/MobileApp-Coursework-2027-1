@@ -65,6 +65,16 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 </details>
 
+<details>
+<summary><b>jony-cr26</b> · Five Nights At ESCOM</summary>
+<br>
+
+| Project | What is submitted | Page |
+|---|---|---|
+| Five Nights At ESCOM | Add General Tecla as a new character with a music box winding mechanic in Nights 1 and 2 · [integrated PR #15](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/15) | [Open](proyectos/ChavezRomeroJonathan/README.md)
+
+</details>
+
 ## Course repositories and student portfolios
 
 | Course or resource | Public repositories |
