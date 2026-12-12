@@ -11,11 +11,19 @@
 | 📦 Largest delivery | Integrated release PR to the course repo: **39 files, +4,194 lines** |
 | 🤝 Team role | Integrator for a 4-person team: reviewed and merged teammates' PRs |
 
+## 🎬 Demo video
+
+<a href="https://youtu.be/moZpKvzN_bs"><img src="https://i.ytimg.com/vi/moZpKvzN_bs/hqdefault.jpg" width="480" alt="EduTycoon demo video"></a>
+
+▶️ [Watch the demo on YouTube](https://youtu.be/moZpKvzN_bs). It shows the day/night cycle, decision events, purchase rule, autosave and CI running in the game.
+
 ---
 
 ## Highlights
 
 ### 1. Day/night cycle: a real-time simulation that drives the game economy · [PR #31](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/31)
+
+<p align="center"><img src="docs/img/dn-01-day.jpg" width="260" alt="Day with the in-game clock"> <img src="docs/img/dn-03-night-lights.jpg" width="260" alt="Night with campus lights"> <img src="docs/img/dn-04-dawn-summary.jpg" width="260" alt="Dawn summary"></p>
 
 I made time a core game mechanic. Each game day runs from 06:00 to 06:00 on an in-game clock.
 
@@ -26,6 +34,8 @@ I made time a core game mechanic. Each game day runs from 06:00 to 06:00 on an i
 
 ### 2. Decision-event engine: player choices with economic trade-offs · [PR #15](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/15)
 
+<p align="center"><img src="docs/img/de-01-decision-event.jpg" width="420" alt="Decision window"></p>
+
 A rules engine fires up to 3 dilemmas per game day and plugs into the game loop through an observer interface.
 
 - **Dilemmas.** Examples include a bribe offered by an inspector, a corporate sponsorship, hosting a national hackathon and a budget cut. Each one trades money against reputation.
@@ -35,6 +45,8 @@ A rules engine fires up to 3 dilemmas per game day and plugs into the game loop 
 
 ### 3. Purchase rule: domain rules enforced in one place · [PR #7](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/7)
 
+<p align="center"><img src="docs/img/pc-01-building-window.jpg" width="480" alt="Not enough money: missing amount and disabled button"></p>
+
 I modeled every purchase as a typed result (`Permitida`, `SaldoInsuficiente`, `NivelMaximo`), so the player can never spend more than they have.
 
 - The UI shows the exact missing amount and disables the buy button.
@@ -42,6 +54,8 @@ I modeled every purchase as a typed result (`Permitida`, `SaldoInsuficiente`, `N
 - The team later extended the same model with rival and knowledge checks.
 
 ### 4. Reliable autosave · [PR #18](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/18)
+
+<p align="center"><img src="docs/img/as-01-before-exit.jpg" width="260" alt="Before leaving"> <img src="docs/img/as-02-after-reload.jpg" width="260" alt="After reloading"></p>
 
 The game saves to the player's slot at the end of every cycle, when the app goes to background, and when the player exits a match. A guard prevents two saves from running at once. It is tested against a fake persistence layer (**5 tests**).
 
@@ -58,6 +72,13 @@ I set up a GitHub Actions pipeline that runs the unit tests and builds the debug
   - [#12 Audio toggle](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/12)
   - [#8 Code walkthrough](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/8)
 - **Documentation.** I drew the [project architecture diagrams](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/4) for the team.
+
+## ⚙️ Engineering evidence
+
+| Game cycle architecture | CI on a pull request |
+|---|---|
+| <img src="docs/img/edutycoon-game-cycle-architecture.png" width="380" alt="Game cycle architecture"> | <img src="docs/img/edutycoon-ci-checks.png" width="380" alt="CI checks passing"> |
+| My day/night, decision and autosave engines plug into this cycle. | The tests and the build pass before merge. |
 
 ## How my systems fit in the game loop
 
