@@ -23,7 +23,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 ## Semester portfolio
 
-**6 portfolios · 17 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
+**9 portfolios · 24 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -433,6 +433,29 @@ Captures:
 <img src="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540" width="360"> <img src="https://github.com/user-attachments/assets/65a4cadb-1be0-4b98-af1e-f13097c9a6da" width="360"> <img src="https://github.com/user-attachments/assets/f445eb4f-daa4-4744-a944-057aaa27ce37" width="360">
 
 Videos: [EduTycoon](https://www.youtube.com/watch?v=ciAIxBPqX8M) · [ESCOM Tycoon](https://www.youtube.com/watch?v=mmUcXaHatBA) · [POW QA](https://github.com/BrandonVel47/Examen1-POW-QA)
+</details>
+
+<details>
+<summary><b>Alexis177</b> · Five Nights at ESCOM · Agenda IA</summary>
+<br>
+
+| Project | What is submitted | Page |
+|---|---|---|
+| Five Nights at ESCOM | Night 4 in GameMaker with General Tecla, the music box and the TE VEO hallucination · [PR #14](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/14) | [Open](proyectos/Alexis177/five-nights-at-escom/README.md) |
+| Agenda IA | Calendar-event deletion from the Calendar screen and the agent in native Android · [PR #6](https://github.com/jesusGoliat/Agenda_AI/pull/6) | [Open](proyectos/Alexis177/agenda-ia/README.md) |
+
+<h3 align="center">Five Nights at ESCOM — Start of Night 4</h3>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/01-menu.jpg" width="280" loading="lazy" alt="Night 4 in the main menu"><br><sub>Night 4 in the main menu</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/02-tarjeta.jpg" width="280" loading="lazy" alt="Opening note"><br><sub>Opening note</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/03-intruso-cam01.jpg" width="280" loading="lazy" alt="Intruso in CAM 01"><br><sub>Intruso in CAM 01</sub></td></tr></table>
+
+<h3 align="center">General Tecla — Music box and defeat</h3>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/04-caja-musical.jpg" width="210" loading="lazy" alt="Rear view and music box"><br><sub>Rear view and music box</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/05-general-tecla-carga-baja.jpg" width="210" loading="lazy" alt="General Tecla at low charge"><br><sub>General Tecla at low charge</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/06-screamer.jpg" width="210" loading="lazy" alt="Jumpscare at zero charge"><br><sub>Jumpscare at zero charge</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/07-game-over.jpg" width="210" loading="lazy" alt="Game Over"><br><sub>Game Over</sub></td></tr></table>
+
+<h3 align="center">Agenda IA — Team screenshots</h3>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-historial.png" width="170" loading="lazy" alt="Agent plan with confirmation"><br><sub>Agent plan with confirmation</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-plan.png" width="170" loading="lazy" alt="Agent history"><br><sub>Agent history</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-recordatorio.png" width="170" loading="lazy" alt="Reminder proposal"><br><sub>Reminder proposal</sub></td></tr></table>
+
 </details>
 
 ## Course repositories and student portfolios
