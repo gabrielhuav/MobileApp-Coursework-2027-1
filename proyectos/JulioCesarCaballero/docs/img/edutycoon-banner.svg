@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-label="EduTycoon · IPN Tycoon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6C1D45"/>
+      <stop offset="0.55" stop-color="#3a1f5c"/>
+      <stop offset="1" stop-color="#003C71"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#87CEEB"/>
+      <stop offset="0.35" stop-color="#FF9A3C"/>
+      <stop offset="0.65" stop-color="#1B2A55"/>
+      <stop offset="1" stop-color="#FFB199"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="210" rx="18" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity="0.08">
+    <polygon points="820,40 920,90 820,140 720,90"/>
+    <polygon points="870,95 950,135 870,175 790,135"/>
+    <polygon points="760,100 830,135 760,170 690,135"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="905" cy="38" r="2"/><circle cx="950" cy="62" r="1.5"/><circle cx="700" cy="40" r="1.5"/><circle cx="975" cy="30" r="1.2"/>
+  </g>
+  <text x="48" y="78" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">EduTycoon · IPN Tycoon</text>
+  <text x="50" y="114" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#E8D7E1">Julio César Caballero Pérez · DAMN 2027-1 · IPN ESCOM · 7CV4</text>
+  <rect x="50" y="138" width="420" height="8" rx="4" fill="url(#sky)"/>
+  <text x="50" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#C9D6E8" letter-spacing="1.5">KOTLIN · LIBGDX · ANDROID · ROOM · GITHUB ACTIONS</text>
+</svg>
