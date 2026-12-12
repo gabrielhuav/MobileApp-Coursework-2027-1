@@ -240,6 +240,16 @@ One instruction or voice command becomes real actions on the phone. My work:
 
 </details>
 
+<details>
+<summary><b>xime-ngrn</b> · Five Nights At Escom</summary>
+<br>
+
+| Project | What is submitted | Page |
+|---|---|---|
+| Five Nights At Escom | Add Night 2: Intruso like a new character with camera-watch setting and jumpscare · [integrated PR #4](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/4) | [Open](proyectos/XimenaMorenoNogueron/README.md)
+
+</details>
+
 ## Course repositories and student portfolios
 
 | Course or resource | Public repositories |
