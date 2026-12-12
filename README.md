@@ -23,11 +23,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 ## Semester portfolio
 
-<<<<<<< HEAD
-**4 portfolios · 9 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
-=======
-**5 portfolios · 14 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
->>>>>>> upstream/main
+**6 portfolios · 17 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -189,7 +185,6 @@ Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelric
 </details>
 
 <details>
-<<<<<<< HEAD
 <summary><b>ManuelAAM</b> · EduTycoon (Interactive HUD · Vice City Easter Egg · 60 FPS Rework)</summary>
 <br>
 
@@ -268,7 +263,7 @@ Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelric
 
 </details>
 
-=======
+<details>
 <summary><b>jesusGoliat</b> · 🎮 EduTycoon · 📅 Agenda IA</summary>
 <br>
 
@@ -347,7 +342,6 @@ Captures:
 Videos: [EduTycoon](https://www.youtube.com/watch?v=ciAIxBPqX8M) · [ESCOM Tycoon](https://www.youtube.com/watch?v=mmUcXaHatBA) · [POW QA](https://github.com/BrandonVel47/Examen1-POW-QA)
 </details>
 
->>>>>>> upstream/main
 ## Course repositories and student portfolios
 
 | Course or resource | Public repositories |
