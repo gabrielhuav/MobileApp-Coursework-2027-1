@@ -84,6 +84,24 @@ Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelric
 
 </details>
 
+<details>
+<summary><b>El Paso Final team</b> · TheMike54 · VictorMoreno-Code · IanRey692 · El Paso Final · Five Nights at ESCOM</summary>
+<br>
+
+Team portfolio for **El Paso Final**, our original 2D metroidvania for Android (Godot 4.7.2), now in open beta on [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal), plus the team's contributions to the course's **Five Nights at ESCOM** (GameMaker). Each page describes the project and what each member did.
+
+| Project | What the team submitted | Page |
+|---|---|---|
+| El Paso Final | Original game built from scratch: La Celda and Las Raíces zones, katana combat, map, shop, fast travel, charms, touch and controller input, project validator and CI · [source](https://github.com/TheMike54/el-paso-final) · [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal) | [Open](proyectos/VictorMoreno-Code/el-paso-final/README.md) |
+| Five Nights at ESCOM | Code audit [PR #5](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/5) · Options panel [PR #6](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/6) · Night 3: the Operator [PR #12](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/12) · Night Office [PR #11](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/11) | [Open](proyectos/VictorMoreno-Code/five-nights-at-escom/README.md) |
+
+<img src="proyectos/VictorMoreno-Code/el-paso-final/docs/img/01_menu_principal.jpg" height="100" loading="lazy" alt="El Paso Final: main menu">
+<img src="proyectos/VictorMoreno-Code/el-paso-final/docs/img/02_las_raices_gameplay.jpg" height="100" loading="lazy" alt="El Paso Final: Las Raíces gameplay">
+<img src="proyectos/VictorMoreno-Code/five-nights-at-escom/docs/img/01_operadora_cam13.jpg" height="100" loading="lazy" alt="Five Nights at ESCOM: the Operator on CAM 13">
+<img src="proyectos/VictorMoreno-Code/five-nights-at-escom/docs/img/04_telefono_llamada_perdida.jpg" height="100" loading="lazy" alt="Five Nights at ESCOM: desk phone with a missed call">
+
+</details>
+
 ## Course repositories and student portfolios
 
 | Course or resource | Public repositories |
