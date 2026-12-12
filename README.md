@@ -439,6 +439,15 @@ Videos: [EduTycoon](https://www.youtube.com/watch?v=ciAIxBPqX8M) · [ESCOM Tycoo
 <summary><b>Alexis177</b> · Five Nights at ESCOM · Agenda IA</summary>
 <br>
 
+<h3 align="center">Project videos</h3>
+
+<table align="center">
+<tr>
+<td align="center" valign="top"><a href="https://youtu.be/nCzuX3dvS1w"><img src="https://i.ytimg.com/vi/nCzuX3dvS1w/mqdefault.jpg" width="300" alt="Watch Five Nights at ESCOM Night 4 on YouTube"></a><br><sub>▶ Five Nights at ESCOM · Night 4</sub></td>
+<td align="center" valign="top"><a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="300" alt="Watch the Agenda IA team demo on YouTube"></a><br><sub>▶ Agenda IA · Team demo</sub></td>
+</tr>
+</table>
+
 | Project | What is submitted | Page |
 |---|---|---|
 | Five Nights at ESCOM | Night 4 in GameMaker with General Tecla, the music box and the TE VEO hallucination · [PR #14](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/14) | [Open](proyectos/Alexis177/five-nights-at-escom/README.md) |

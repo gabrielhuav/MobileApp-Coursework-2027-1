@@ -397,6 +397,15 @@ Una instrucción o comando de voz se convierte en acciones reales en el teléfon
 <summary><b>Alexis177</b> · Five Nights at ESCOM · Agenda IA</summary>
 <br>
 
+<h3 align="center">Videos de los proyectos</h3>
+
+<table align="center">
+<tr>
+<td align="center" valign="top"><a href="https://youtu.be/nCzuX3dvS1w"><img src="https://i.ytimg.com/vi/nCzuX3dvS1w/mqdefault.jpg" width="300" alt="Ver en YouTube la Noche 4 de Five Nights at ESCOM"></a><br><sub>▶ Five Nights at ESCOM · Noche 4</sub></td>
+<td align="center" valign="top"><a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="300" alt="Ver en YouTube el video del equipo de Agenda IA"></a><br><sub>▶ Agenda IA · Video del equipo</sub></td>
+</tr>
+</table>
+
 | Proyecto | Qué se entrega | Ficha |
 |---|---|---|
 | Five Nights at ESCOM | Noche 4 en GameMaker con General Tecla, la caja musical y la alucinación TE VEO · [PR #14](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/14) | [Ver](proyectos/Alexis177/five-nights-at-escom/README.md) |
