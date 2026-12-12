@@ -23,7 +23,7 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 
 ## Catálogo del semestre
 
-**3 portafolios · 6 proyectos.** Despliega una entrega para ver sus proyectos. La ficha completa de cada uno está en [proyectos](proyectos/), en una carpeta por cuenta de GitHub.
+**4 portafolios · 9 proyectos.** Despliega una entrega para ver sus proyectos. La ficha completa de cada uno está en [proyectos](proyectos/), en una carpeta por cuenta de GitHub.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -62,6 +62,31 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 | Proyecto | Qué se entrega | Ficha |
 |---|---|---|
 | EduTycoon | Ciclo día/noche, eventos de decisión, regla de compra, autoguardado y CI (Kotlin y libGDX); 37 pruebas unitarias · [PR integrado #13](https://github.com/gabrielhuav/EDU_Tycoon/pull/13) | [Ver](proyectos/JulioCesarCaballero/README.md) |
+
+</details>
+
+<details>
+<summary><b>ManuelAAM</b> · EduTycoon (HUD Interactivo · Easter Egg Vice City · Rework 60 FPS)</summary>
+<br>
+
+| Proyecto | Qué se entrega | Ficha |
+|---|---|---|
+| EduTycoon — HUD Interactivo y Monedas Voladoras | Animación de monedas volando en curva Bézier hacia el HUD con rebote, contador progresivo exacto, modales clicables (Dinero, Alumnos, Reputación) e historial de sesión · [PR #25](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/25) · [Issue #24](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/24) | [Ver](proyectos/ManuelAAM/edutycoon-interactive-hud/README.md) |
+| EduTycoon — Easter Egg Vice City | Tema secreto estilo GTA VI / Vice City (`Jason Duval` / `Lucia Caminos`), paleta Miami, monedas/burbujas **BuckMe** e ícono degradado de alumnos · [PR #27](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/27) · [Issue #26](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/26) | [Ver](proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/README.md) |
+| EduTycoon — Rework Next-Gen 60 FPS | Optimización de FPS en zoom out, arrastre 1:1 + inercia `fling`, eliminación del fondo negro, terreno/árboles/cercas estilo *Los Sims 3* y pasto degradado Vice City · [PR #29](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/29) · [Issue #28](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/28) | [Ver](proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/README.md) |
+
+<p>
+  <img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/02_modal_dinero.jpg" width="220" loading="lazy" alt="EduTycoon: Modal informativo de dinero y HUD superior izquierdo">
+  <img src="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/01_vice_city_buckme_burbujas.jpg" width="220" loading="lazy" alt="EduTycoon: Easter Egg Vice City y burbujas BuckMe">
+  <img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/01_monedas_volando_hud.jpg" width="220" loading="lazy" alt="EduTycoon: Recolección de monedas flotantes hacia el HUD">
+</p>
+
+<p>
+  <a href="https://youtu.be/izY2RKLvMDo"><img src="https://i.ytimg.com/vi/izY2RKLvMDo/mqdefault.jpg" width="220" loading="lazy" alt="Video demo Easter Egg Vice City"></a>
+  <a href="https://youtu.be/EXZPWsRJTgE"><img src="https://i.ytimg.com/vi/EXZPWsRJTgE/mqdefault.jpg" width="220" loading="lazy" alt="Video demo Rework 60 FPS y HUD Interactivo"></a>
+</p>
+
+Videos: [Easter Egg Vice City (YouTube)](https://youtu.be/izY2RKLvMDo) · [Rework 60 FPS, Menú Interactivo y Burbujas Flotantes (YouTube)](https://youtu.be/EXZPWsRJTgE)
 
 </details>
 

@@ -23,7 +23,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 ## Semester portfolio
 
-**3 portfolios · 6 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
+**4 portfolios · 9 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -81,6 +81,31 @@ Team portfolio for **Lexi**, a native Android Spanish–English vocabulary game 
 | | Politécnico Open World | Robot Estudiantx voices and subtitles [PR #169](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/169) · La Tzitzimime voices and subtitles [PR #183](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/183) | [Open](proyectos/GoldPanter21/politecnico-open-world/README.md) |
 
 Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelricardotgc)](https://youtu.be/FmPemoPHijw) · Lexi and POW demos in each member's `docs/` folder.
+
+</details>
+
+<details>
+<summary><b>ManuelAAM</b> · EduTycoon (Interactive HUD · Vice City Easter Egg · 60 FPS Rework)</summary>
+<br>
+
+| Project | What is submitted | Page |
+|---|---|---|
+| EduTycoon — Interactive HUD & Coin Flight | Flying Bézier coin collection, progressive HUD counter bounce, clickable Money/Students/Reputation modals & session ledger · [PR #25](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/25) · [Issue #24](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/24) | [Open](proyectos/ManuelAAM/edutycoon-interactive-hud/README.md) |
+| EduTycoon — Vice City Easter Egg | Secret GTA VI / Vice City theme (`Jason Duval` / `Lucia Caminos`), Miami palette, BuckMe coins/bubbles & gradient students icon · [PR #27](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/27) · [Issue #26](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/26) | [Open](proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/README.md) |
+| EduTycoon — Next-Gen Campus Rework | 60 FPS zoom-out optimization, 1:1 drag + analytical fling, zero black void, *The Sims 3*-style terrain/trees/fences & Vice City gradient grass · [PR #29](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/29) · [Issue #28](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/28) | [Open](proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/README.md) |
+
+<p>
+  <img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/02_modal_dinero.jpg" width="220" loading="lazy" alt="EduTycoon: Money info modal and top-left HUD">
+  <img src="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/01_vice_city_buckme_burbujas.jpg" width="220" loading="lazy" alt="EduTycoon: Vice City Easter Egg and BuckMe bubbles">
+  <img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/01_monedas_volando_hud.jpg" width="220" loading="lazy" alt="EduTycoon: Flying coins collection into HUD">
+</p>
+
+<p>
+  <a href="https://youtu.be/izY2RKLvMDo"><img src="https://i.ytimg.com/vi/izY2RKLvMDo/mqdefault.jpg" width="220" loading="lazy" alt="EduTycoon Vice City Easter Egg YouTube demo"></a>
+  <a href="https://youtu.be/EXZPWsRJTgE"><img src="https://i.ytimg.com/vi/EXZPWsRJTgE/mqdefault.jpg" width="220" loading="lazy" alt="EduTycoon 60 FPS Rework & Interactive HUD YouTube demo"></a>
+</p>
+
+Videos: [Vice City Easter Egg (YouTube)](https://youtu.be/izY2RKLvMDo) · [60 FPS Rework, Interactive HUD &amp; Floating Bubbles (YouTube)](https://youtu.be/EXZPWsRJTgE)
 
 </details>
 
