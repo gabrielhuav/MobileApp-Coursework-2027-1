@@ -59,13 +59,22 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 <summary><b>Javier-Gamez</b> · EduTycoon · Agenda IA</summary>
 <br>
 
-| Proyecto | Qué se entrega | Ficha |
-|---|---|---|
-| EduTycoon | QA en celular físico (CP-R12 a CP-R14) y declaración de IA del PR de dificultad del rival (Kotlin y libGDX) · [PR #10](https://github.com/gabrielhuav/EDU_Tycoon/pull/10) · [video](https://youtu.be/24CzgLC0EOA) | [Ver](proyectos/Javier-Gamez/edu-tycoon/README.md) |
-| Agenda IA | Herramientas del agente para editar y borrar notas, y recordatorios pendientes (Kotlin y Compose) · [PR #7](https://github.com/jesusGoliat/Agenda_AI/pull/7) · [PR #8](https://github.com/jesusGoliat/Agenda_AI/pull/8) · [video](https://youtu.be/D8VQOgi1uKE) | [Ver](proyectos/Javier-Gamez/agenda-ia/README.md) |
-
-<img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/01_selector_dificultad.jpg" width="200" loading="lazy" alt="EduTycoon: selector de dificultad del rival">
-<img src="proyectos/Javier-Gamez/agenda-ia/docs/img/04_recordatorios_pendientes.jpg" width="100" loading="lazy" alt="Agenda IA: hoja de recordatorios pendientes">
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://youtu.be/24CzgLC0EOA"><img src="https://i.ytimg.com/vi/24CzgLC0EOA/mqdefault.jpg" width="320" loading="lazy" alt="EduTycoon"></a>
+      <br><b>EduTycoon</b>
+      <br><sub>QA en celular físico (CP-R12 a CP-R14) y declaración de IA del PR de dificultad del rival · Kotlin y libGDX</sub>
+      <br><a href="https://github.com/gabrielhuav/EDU_Tycoon/pull/10">PR #10</a> · <a href="proyectos/Javier-Gamez/edu-tycoon/README.md">Ver ficha</a> · <a href="https://youtu.be/24CzgLC0EOA">▶ Ver video</a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://youtu.be/D8VQOgi1uKE"><img src="https://i.ytimg.com/vi/D8VQOgi1uKE/mqdefault.jpg" width="320" loading="lazy" alt="Agenda IA"></a>
+      <br><b>Agenda IA</b>
+      <br><sub>Herramientas del agente para editar y borrar notas, y recordatorios pendientes · Kotlin y Compose</sub>
+      <br><a href="https://github.com/jesusGoliat/Agenda_AI/pull/7">PR #7</a> · <a href="https://github.com/jesusGoliat/Agenda_AI/pull/8">PR #8</a> · <a href="proyectos/Javier-Gamez/agenda-ia/README.md">Ver ficha</a> · <a href="https://youtu.be/D8VQOgi1uKE">▶ Ver video</a>
+    </td>
+  </tr>
+</table>
 
 </details>
 
