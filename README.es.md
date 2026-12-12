@@ -226,6 +226,7 @@ Una instrucción o comando de voz se convierte en acciones reales en el teléfon
 <br>
 
 <div align="center">
+  <img src="proyectos/ManuelAAM/miami_banner_fondo.jpg" width="760" loading="lazy" alt="Banner EduTycoon Vice City">
   <h3>🎮 EduTycoon — IPN Tycoon (Entrega 3 · Actualización Next-Gen)</h3>
   <p>
     <b>Autor:</b> Aragón Martínez Manuel Alejandro &nbsp;|&nbsp;

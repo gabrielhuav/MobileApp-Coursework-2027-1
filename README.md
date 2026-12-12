@@ -189,6 +189,7 @@ Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelric
 <br>
 
 <div align="center">
+  <img src="proyectos/ManuelAAM/miami_banner_fondo.jpg" width="760" loading="lazy" alt="EduTycoon Vice City Banner">
   <h3>🎮 EduTycoon — IPN Tycoon (Delivery 3 · Next-Gen Update)</h3>
   <p>
     <b>Author:</b> Aragón Martínez Manuel Alejandro &nbsp;|&nbsp;
