@@ -56,6 +56,20 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
 </details>
 
 <details>
+<summary><b>Javier-Gamez</b> · EduTycoon · Agenda IA</summary>
+<br>
+
+| Proyecto | Qué se entrega | Ficha |
+|---|---|---|
+| EduTycoon | QA en celular físico (CP-R12 a CP-R14) y declaración de IA del PR de dificultad del rival (Kotlin y libGDX) · [PR #10](https://github.com/gabrielhuav/EDU_Tycoon/pull/10) · [video](https://youtu.be/24CzgLC0EOA) | [Ver](proyectos/Javier-Gamez/edu-tycoon/README.md) |
+| Agenda IA | Herramientas del agente para editar y borrar notas, y recordatorios pendientes (Kotlin y Compose) · [PR #7](https://github.com/jesusGoliat/Agenda_AI/pull/7) · [PR #8](https://github.com/jesusGoliat/Agenda_AI/pull/8) · [video](https://youtu.be/D8VQOgi1uKE) | [Ver](proyectos/Javier-Gamez/agenda-ia/README.md) |
+
+<img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/01_selector_dificultad.jpg" width="200" loading="lazy" alt="EduTycoon: selector de dificultad del rival">
+<img src="proyectos/Javier-Gamez/agenda-ia/docs/img/04_recordatorios_pendientes.jpg" width="100" loading="lazy" alt="Agenda IA: hoja de recordatorios pendientes">
+
+</details>
+
+<details>
 <summary><b>JulioCesarCaballero</b> · EduTycoon</summary>
 <br>
 

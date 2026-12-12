@@ -56,6 +56,20 @@ Course materials and student portfolio for **Native Mobile Application Developme
 </details>
 
 <details>
+<summary><b>Javier-Gamez</b> · EduTycoon · Agenda IA</summary>
+<br>
+
+| Project | What is submitted | Page |
+|---|---|---|
+| EduTycoon | QA on a physical phone (CP-R12 to CP-R14) and AI-use declaration for the rival difficulty PR (Kotlin and libGDX) · [PR #10](https://github.com/gabrielhuav/EDU_Tycoon/pull/10) · [video](https://youtu.be/24CzgLC0EOA) | [Open](proyectos/Javier-Gamez/edu-tycoon/README.md) |
+| Agenda IA | Agent tools to edit and delete notes, and pending reminders (Kotlin and Compose) · [PR #7](https://github.com/jesusGoliat/Agenda_AI/pull/7) · [PR #8](https://github.com/jesusGoliat/Agenda_AI/pull/8) · [video](https://youtu.be/D8VQOgi1uKE) | [Open](proyectos/Javier-Gamez/agenda-ia/README.md) |
+
+<img src="proyectos/Javier-Gamez/edu-tycoon/docs/img/01_selector_dificultad.jpg" width="200" loading="lazy" alt="EduTycoon: rival difficulty selector">
+<img src="proyectos/Javier-Gamez/agenda-ia/docs/img/04_recordatorios_pendientes.jpg" width="100" loading="lazy" alt="Agenda IA: pending reminders sheet">
+
+</details>
+
+<details>
 <summary><b>JulioCesarCaballero</b> · EduTycoon</summary>
 <br>
 
