@@ -2,8 +2,11 @@
 
 **Autor:** Gerardo Rendón Bibiano ([@Gera120312](https://github.com/Gera120312)) · proyecto individual
 **Tecnología:** Flutter 3.47.2 (Dart 3.13.2) + Flame
-**Video narrado de evidencia:** [Juego de Torre Pixel](https://youtu.be/3xWv-lUZhpg)
 **Origen:** [Gera120312/AplicacionesMoviles_ESCOM/TorrePixel](https://github.com/Gera120312/AplicacionesMoviles_ESCOM/tree/main/TorrePixel), commit [`c255568`](https://github.com/Gera120312/AplicacionesMoviles_ESCOM/commit/c255568)
+
+<a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/hqdefault.jpg" width="420" alt="Video narrado: Juego de Torre Pixel"></a>
+
+**▶ [Video narrado de evidencia](https://youtu.be/3xWv-lUZhpg)** (2:34). Los enlaces a cada parte del video están en la sección [Evidencias](#evidencias--evidence).
 
 ## Español
 

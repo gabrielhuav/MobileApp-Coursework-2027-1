@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-label="Gera120312 · DAMN 2027-1 portfolio: Freedom Knight, Politécnico Open World and Torre Pixel">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2B1440"/>
+      <stop offset="0.5" stop-color="#3A1F5C"/>
+      <stop offset="1" stop-color="#0B2E4F"/>
+    </linearGradient>
+    <linearGradient id="lava" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7B4BC4"/>
+      <stop offset="0.4" stop-color="#FF6A1A"/>
+      <stop offset="0.7" stop-color="#F5C542"/>
+      <stop offset="1" stop-color="#6EC6FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="210" rx="18" fill="url(#bg)"/>
+  <!-- pixel tower -->
+  <g fill="#ffffff" opacity="0.10">
+    <rect x="860" y="30" width="56" height="160"/>
+    <rect x="850" y="22" width="76" height="14"/>
+  </g>
+  <g fill="#F5C542" opacity="0.85">
+    <rect x="872" y="58" width="10" height="14"/><rect x="894" y="58" width="10" height="14"/>
+    <rect x="872" y="98" width="10" height="14"/><rect x="894" y="98" width="10" height="14"/>
+    <rect x="872" y="138" width="10" height="14"/><rect x="894" y="138" width="10" height="14"/>
+  </g>
+  <!-- platforms -->
+  <g fill="#3DDC84" opacity="0.7">
+    <rect x="760" y="150" width="60" height="8"/>
+    <rect x="950" y="110" width="40" height="8"/>
+    <rect x="780" y="80" width="46" height="8"/>
+  </g>
+  <!-- pixel sword -->
+  <g fill="#E8E8F0" opacity="0.9">
+    <rect x="720" y="40" width="8" height="70"/>
+    <rect x="706" y="108" width="36" height="8"/>
+    <rect x="720" y="116" width="8" height="18"/>
+  </g>
+  <rect x="716" y="32" width="16" height="8" fill="#E8E8F0" opacity="0.9"/>
+  <g fill="#ffffff">
+    <rect x="660" y="36" width="3" height="3"/><rect x="975" y="40" width="3" height="3"/><rect x="820" y="30" width="2" height="2"/><rect x="690" y="160" width="2" height="2"/>
+  </g>
+  <text x="48" y="76" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">Gera120312 · DAMN 2027-1</text>
+  <text x="50" y="110" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#E3D6F2">Gerardo Rendón Bibiano · IPN ESCOM · 7CV4</text>
+  <rect x="50" y="130" width="440" height="8" rx="4" fill="url(#lava)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">
+    <rect x="50" y="154" width="150" height="32" rx="16" fill="#7B4BC4"/>
+    <text x="125" y="175" text-anchor="middle" fill="#ffffff">Freedom Knight</text>
+    <rect x="212" y="154" width="214" height="32" rx="16" fill="#B5402F"/>
+    <text x="319" y="175" text-anchor="middle" fill="#ffffff">Politécnico Open World</text>
+    <rect x="438" y="154" width="124" height="32" rx="16" fill="#1F6FB2"/>
+    <text x="500" y="175" text-anchor="middle" fill="#ffffff">Torre Pixel</text>
+  </g>
+</svg>
