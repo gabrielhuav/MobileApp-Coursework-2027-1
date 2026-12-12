@@ -23,7 +23,7 @@ Course materials and student portfolio for **Native Mobile Application Developme
 
 ## Semester portfolio
 
-**7 portfolios · 18 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
+**8 portfolios · 21 projects.** Expand a submission to see its projects. Each project page is in [proyectos](proyectos/), with one folder per GitHub account.
 
 <details>
 <summary><b>Chieloni</b> · Freedom Knight · Ritmo Descontrolado</summary>
@@ -238,6 +238,29 @@ One instruction or voice command becomes real actions on the phone. My work:
 <sub>▶ Watch the Agenda IA demo</sub>
 </p>
 
+</details>
+
+<details>
+<summary><b>BrandonVel47</b>: Politécnico Open World, EduTycoon and ESCOM Tycoon</summary>
+<br>
+
+| Member | Project | What is submitted | Page |
+|---|---|---|---|
+| BrandonVel47 | Politécnico Open World | Extraordinary finishers and practice mode · [PR #151](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/151) | [Open](proyectos/BrandonVel47/politecnico-open-world/README.md) |
+| BrandonVel47 | EduTycoon | Ghost buildings, animated construction and crews · [PR #23](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/23) | [Open](proyectos/BrandonVel47/edu-tycoon/README.md) |
+| BrandonVel47 | ESCOM Tycoon | Day in progress and day summary (P5 and P6) · [PR #18](https://github.com/hernandezalvirdemariaguadalupe-cyber/AplicacionesMoviles/pull/18) | [Open](proyectos/BrandonVel47/escom-tycoon-p5-p6/README.md) |
+
+Captures:
+ ## Politecnico Open World:
+<img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-selector.jpeg" width="360"> <img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/cp02-boton-menu.jpeg" width="360"> <img src="proyectos/BrandonVel47/politecnico-open-world/docs/img/combate-llorona-vs-paramedico.png" width="360">
+
+ ## EduTycoon:
+<img src="proyectos/BrandonVel47/edu-tycoon/docs/img/construccion-animada-y-cuadrillas.jpeg" width="360"> <img src="https://github.com/user-attachments/assets/125324c8-7f19-4162-a16c-52e0f4d7715a" width="360"> <img src="https://github.com/user-attachments/assets/fa9274d2-f655-4971-8171-180112012cac" width="360"> 
+
+ ## ESCOM Tycoon:
+<img src="https://github.com/user-attachments/assets/17eda014-b089-4224-bedd-f91f58519540" width="360"> <img src="https://github.com/user-attachments/assets/65a4cadb-1be0-4b98-af1e-f13097c9a6da" width="360"> <img src="https://github.com/user-attachments/assets/f445eb4f-daa4-4744-a944-057aaa27ce37" width="360">
+
+Videos: [EduTycoon](https://www.youtube.com/watch?v=ciAIxBPqX8M) · [ESCOM Tycoon](https://www.youtube.com/watch?v=mmUcXaHatBA) · [POW QA](https://github.com/BrandonVel47/Examen1-POW-QA)
 </details>
 
 <details>
