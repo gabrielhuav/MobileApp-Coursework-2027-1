@@ -435,6 +435,171 @@ Captures:
 Videos: [EduTycoon](https://www.youtube.com/watch?v=ciAIxBPqX8M) · [ESCOM Tycoon](https://www.youtube.com/watch?v=mmUcXaHatBA) · [POW QA](https://github.com/BrandonVel47/Examen1-POW-QA)
 </details>
 
+
+<details>
+<summary><b>FiniteMusic</b> · Projection Mapping</summary>
+<br>
+
+<p align="center">
+  <img src="proyectos/FiniteMusic/projection-mapping/docs/img/banner.svg"
+       width="100%" alt="Projection Mapping — Spatial Media Engine">
+</p>
+
+<h3 align="center">Projection Mapping</h3>
+
+<p align="center">
+  <b>Transform spaces. Control the projection.</b><br>
+  <sub>FiniteMusic · Lead Developer & Software Architect</sub><br>
+  <sub>Individual project · IPN · ESCOM · DAMN 2027-1</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
+  <img src="https://img.shields.io/badge/Expo-SDK_58-000020?style=for-the-badge&logo=expo" alt="Expo SDK 58">
+  <img src="https://img.shields.io/badge/Three.js-WebGL-18181B?style=for-the-badge&logo=threedotjs" alt="Three.js">
+  <img src="https://img.shields.io/badge/Socket.IO-Real_Time-010101?style=for-the-badge&logo=socketdotio" alt="Socket.IO">
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB">
+</p>
+
+<h3 align="center">Official Product Showcase</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=QZeKMBgnmdM">
+    <img src="https://img.youtube.com/vi/QZeKMBgnmdM/maxresdefault.jpg"
+         width="760" loading="lazy"
+         alt="Projection Mapping — Official Product Showcase">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=QZeKMBgnmdM">
+    <img src="https://img.shields.io/badge/Watch_demonstration-FF0000?style=for-the-badge&logo=youtube&logoColor=white"
+         alt="Watch demonstration">
+  </a>
+</p>
+
+<p align="center">
+  A multimedia projection system designed to manage,
+  calibrate and control projection surfaces through
+  an Android application, using a distributed
+  architecture and real-time communication.
+</p>
+
+<table align="center">
+<tr>
+  <td width="33%" align="center">
+    <h2>3</h2>
+    <sub>Core modules</sub>
+  </td>
+  <td width="33%" align="center">
+    <h2>2</h2>
+    <sub>Android devices</sub>
+  </td>
+  <td width="33%" align="center">
+    <h2>1</h2>
+    <sub>Physical projector</sub>
+  </td>
+</tr>
+</table>
+
+<h3 align="center">Mobile Experience</h3>
+
+<table align="center">
+<tr>
+<td width="33%" align="center" valign="top">
+  <img src="proyectos/FiniteMusic/projection-mapping/docs/img/02-projects.png"
+       width="200" loading="lazy" alt="Project management">
+  <br><b>Project management</b>
+  <br><sub>Audiovisual project administration.</sub>
+</td>
+<td width="33%" align="center" valign="top">
+  <img src="proyectos/FiniteMusic/projection-mapping/docs/img/03-media-library.png"
+       width="200" loading="lazy" alt="Media library">
+  <br><b>Media library</b>
+  <br><sub>Image and video management.</sub>
+</td>
+<td width="33%" align="center" valign="top">
+  <img src="proyectos/FiniteMusic/projection-mapping/docs/img/05-calibration-2d.png"
+       width="200" loading="lazy" alt="Geometric calibration">
+  <br><b>Geometric calibration</b>
+  <br><sub>Interactive surface adjustment.</sub>
+</td>
+</tr>
+</table>
+
+<h3 align="center">From Software to Physical Space</h3>
+
+<table align="center">
+<tr>
+<td width="50%" align="center" valign="top">
+  <img src="proyectos/FiniteMusic/projection-mapping/docs/img/06-projection-2d.png"
+       width="420" loading="lazy" alt="Web player">
+  <br><b>Web Player</b>
+  <br><sub>Multimedia rendering with Three.js and WebGL.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <img src="proyectos/FiniteMusic/projection-mapping/docs/img/07-physical-projection.png"
+       width="420" loading="lazy" alt="Physical projection">
+  <br><b>Physical Projection</b>
+  <br><sub>Real-world projection using the HY300GT.</sub>
+</td>
+</tr>
+</table>
+
+<h3 align="center">Engineering & Development</h3>
+
+<p align="center">
+  <img src="proyectos/FiniteMusic/projection-mapping/docs/img/architecture.svg"
+       width="100%" loading="lazy" alt="System architecture">
+</p>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+<b>Individual contribution</b>
+<br><br>
+System conception, design and end-to-end development:
+software architecture, mobile application, REST API,
+Socket.IO communication, data persistence, graphics
+rendering, geometric calibration, user interfaces,
+software testing and technical documentation.
+</td>
+<td width="50%" valign="top">
+<b>Practical application</b>
+<br><br>
+Remote control and adaptation of audiovisual content
+to physical surfaces through a mobile device,
+simplifying calibration and reducing dependence on
+the computer connected to the projector.
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <b>Testing environment</b><br>
+  <sub>Samsung Galaxy A35 5G · Samsung Galaxy S23 · Android 17</sub><br>
+  <sub>Lenovo LOQ · NVIDIA RTX 3050 · HY300GT</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/FiniteMusic/projection-mapping/README.md">
+    <img src="https://img.shields.io/badge/Full_documentation-7C3AED?style=for-the-badge&logo=readme&logoColor=white"
+         alt="Full documentation">
+  </a>
+  <a href="https://github.com/FiniteMusic/Projection_mapping">
+    <img src="https://img.shields.io/badge/Source_repository-181717?style=for-the-badge&logo=github&logoColor=white"
+         alt="Source repository">
+  </a>
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/11">
+    <img src="https://img.shields.io/badge/Pull_Request-%2311-0891B2?style=for-the-badge&logo=github&logoColor=white"
+         alt="Pull Request 11">
+  </a>
+</p>
+
+</details>
+
+
 ## Course repositories and student portfolios
 
 | Course or resource | Public repositories |

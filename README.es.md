@@ -393,6 +393,171 @@ Una instrucción o comando de voz se convierte en acciones reales en el teléfon
 
 </details>
 
+
+<details>
+<summary><b>FiniteMusic</b> · Projection Mapping</summary>
+<br>
+
+<p align="center">
+  <img src="proyectos/FiniteMusic/projection-mapping/docs/img/banner.svg"
+       width="100%" alt="Projection Mapping — Spatial Media Engine">
+</p>
+
+<h3 align="center">Projection Mapping</h3>
+
+<p align="center">
+  <b>Transforma espacios. Controla la proyección.</b><br>
+  <sub>FiniteMusic · Lead Developer & Software Architect</sub><br>
+  <sub>Proyecto individual · IPN · ESCOM · DAMN 2027-1</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
+  <img src="https://img.shields.io/badge/Expo-SDK_58-000020?style=for-the-badge&logo=expo" alt="Expo SDK 58">
+  <img src="https://img.shields.io/badge/Three.js-WebGL-18181B?style=for-the-badge&logo=threedotjs" alt="Three.js">
+  <img src="https://img.shields.io/badge/Socket.IO-Real_Time-010101?style=for-the-badge&logo=socketdotio" alt="Socket.IO">
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB">
+</p>
+
+<h3 align="center">Official Product Showcase</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=QZeKMBgnmdM">
+    <img src="https://img.youtube.com/vi/QZeKMBgnmdM/maxresdefault.jpg"
+         width="760" loading="lazy"
+         alt="Projection Mapping — Official Product Showcase">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=QZeKMBgnmdM">
+    <img src="https://img.shields.io/badge/Ver_demostración-FF0000?style=for-the-badge&logo=youtube&logoColor=white"
+         alt="Ver demostración">
+  </a>
+</p>
+
+<p align="center">
+  Sistema de proyección multimedia que permite administrar,
+  calibrar y controlar superficies de proyección desde una
+  aplicación Android mediante una arquitectura distribuida
+  y comunicación en tiempo real.
+</p>
+
+<table align="center">
+<tr>
+  <td width="33%" align="center">
+    <h2>3</h2>
+    <sub>Módulos principales</sub>
+  </td>
+  <td width="33%" align="center">
+    <h2>2</h2>
+    <sub>Dispositivos Android</sub>
+  </td>
+  <td width="33%" align="center">
+    <h2>1</h2>
+    <sub>Proyector físico</sub>
+  </td>
+</tr>
+</table>
+
+<h3 align="center">Experiencia móvil</h3>
+
+<table align="center">
+<tr>
+<td width="33%" align="center" valign="top">
+  <img src="proyectos/FiniteMusic/projection-mapping/docs/img/02-projects.png"
+       width="200" loading="lazy" alt="Gestión de proyectos">
+  <br><b>Gestión de proyectos</b>
+  <br><sub>Administración de proyectos audiovisuales.</sub>
+</td>
+<td width="33%" align="center" valign="top">
+  <img src="proyectos/FiniteMusic/projection-mapping/docs/img/03-media-library.png"
+       width="200" loading="lazy" alt="Biblioteca multimedia">
+  <br><b>Biblioteca multimedia</b>
+  <br><sub>Administración de imágenes y videos.</sub>
+</td>
+<td width="33%" align="center" valign="top">
+  <img src="proyectos/FiniteMusic/projection-mapping/docs/img/05-calibration-2d.png"
+       width="200" loading="lazy" alt="Calibración geométrica">
+  <br><b>Calibración geométrica</b>
+  <br><sub>Ajuste interactivo de superficies.</sub>
+</td>
+</tr>
+</table>
+
+<h3 align="center">Del software al espacio físico</h3>
+
+<table align="center">
+<tr>
+<td width="50%" align="center" valign="top">
+  <img src="proyectos/FiniteMusic/projection-mapping/docs/img/06-projection-2d.png"
+       width="420" loading="lazy" alt="Reproductor web">
+  <br><b>Web Player</b>
+  <br><sub>Renderizado multimedia con Three.js y WebGL.</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <img src="proyectos/FiniteMusic/projection-mapping/docs/img/07-physical-projection.png"
+       width="420" loading="lazy" alt="Proyección física">
+  <br><b>Physical Projection</b>
+  <br><sub>Proyección real mediante HY300GT.</sub>
+</td>
+</tr>
+</table>
+
+<h3 align="center">Ingeniería y desarrollo</h3>
+
+<p align="center">
+  <img src="proyectos/FiniteMusic/projection-mapping/docs/img/architecture.svg"
+       width="100%" loading="lazy" alt="Arquitectura del sistema">
+</p>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+<b>Aportación individual</b>
+<br><br>
+Concepción, diseño y desarrollo integral del sistema:
+arquitectura de software, aplicación móvil, API REST,
+comunicación Socket.IO, persistencia, renderizado
+gráfico, calibración geométrica, interfaces,
+pruebas y documentación técnica.
+</td>
+<td width="50%" valign="top">
+<b>Aplicación práctica</b>
+<br><br>
+Control y adaptación de contenido audiovisual sobre
+superficies físicas desde un dispositivo móvil,
+facilitando la calibración y reduciendo la dependencia
+de la computadora conectada al proyector.
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <b>Entorno de pruebas</b><br>
+  <sub>Samsung Galaxy A35 5G · Samsung Galaxy S23 · Android 17</sub><br>
+  <sub>Lenovo LOQ · NVIDIA RTX 3050 · HY300GT</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/FiniteMusic/projection-mapping/README.md">
+    <img src="https://img.shields.io/badge/Documentación_completa-7C3AED?style=for-the-badge&logo=readme&logoColor=white"
+         alt="Documentación completa">
+  </a>
+  <a href="https://github.com/FiniteMusic/Projection_mapping">
+    <img src="https://img.shields.io/badge/Repositorio_original-181717?style=for-the-badge&logo=github&logoColor=white"
+         alt="Repositorio original">
+  </a>
+  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/pull/11">
+    <img src="https://img.shields.io/badge/Pull_Request-%2311-0891B2?style=for-the-badge&logo=github&logoColor=white"
+         alt="Pull Request 11">
+  </a>
+</p>
+
+</details>
+
+
 ## Repositorios de cursos y portafolios
 
 | Curso o recurso | Repositorios públicos |
