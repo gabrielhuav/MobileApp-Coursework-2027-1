@@ -88,24 +88,74 @@ Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelric
 <summary><b>ManuelAAM</b> · EduTycoon (Interactive HUD · Vice City Easter Egg · 60 FPS Rework)</summary>
 <br>
 
+<div align="center">
+  <h3>🎮 EduTycoon — IPN Tycoon (Delivery 3 · Next-Gen Update)</h3>
+  <p>
+    <b>Author:</b> Aragón Martínez Manuel Alejandro &nbsp;|&nbsp;
+    <b>Student ID (Boleta):</b> <code>2023630411</code> &nbsp;|&nbsp;
+    <b>Group:</b> <code>7CV4</code><br>
+    <b>Institution:</b> IPN · ESCOM &nbsp;|&nbsp;
+    <b>Course:</b> Native Mobile Application Development (2027-1) &nbsp;|&nbsp;
+    <b>Origin:</b> <a href="https://github.com/gabrielhuav/EDU_Tycoon">gabrielhuav/EDU_Tycoon</a> → <a href="https://github.com/JulioCesarCaballero/EDU_Tycoon">JulioCesarCaballero/EDU_Tycoon</a>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Project-EduTycoon_(_IPN_Tycoon_)-0A66C2?style=for-the-badge" alt="EduTycoon">
+    <img src="https://img.shields.io/badge/Group-7CV4-6f42c1?style=for-the-badge" alt="7CV4">
+    <img src="https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin 2.2.10">
+    <img src="https://img.shields.io/badge/libGDX-1.14.0-E74A45?style=for-the-badge" alt="libGDX 1.14.0">
+    <img src="https://img.shields.io/badge/Vice_City-Easter_Egg-C9349B?style=for-the-badge" alt="Vice City">
+    <img src="https://img.shields.io/badge/CI_Tests-65%2F65_Passing-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="65/65 Tests">
+  </p>
+</div>
+<br>
+
 | Project | What is submitted | Page |
 |---|---|---|
-| EduTycoon — Interactive HUD & Coin Flight | Flying Bézier coin collection, progressive HUD counter bounce, clickable Money/Students/Reputation modals & session ledger · [PR #25](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/25) · [Issue #24](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/24) | [Open](proyectos/ManuelAAM/edutycoon-interactive-hud/README.md) |
-| EduTycoon — Vice City Easter Egg | Secret GTA VI / Vice City theme (`Jason Duval` / `Lucia Caminos`), Miami palette, BuckMe coins/bubbles & gradient students icon · [PR #27](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/27) · [Issue #26](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/26) | [Open](proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/README.md) |
-| EduTycoon — Next-Gen Campus Rework | 60 FPS zoom-out optimization, 1:1 drag + analytical fling, zero black void, *The Sims 3*-style terrain/trees/fences & Vice City gradient grass · [PR #29](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/29) · [Issue #28](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/28) | [Open](proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/README.md) |
+| **EduTycoon — Interactive HUD & Coin Flight** | Flying Bézier coin collection, progressive HUD counter bounce, clickable Money/Students/Reputation modals & session ledger · [PR #25](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/25) · [Issue #24](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/24) | [Open](proyectos/ManuelAAM/edutycoon-interactive-hud/README.md) |
+| **EduTycoon — Vice City Easter Egg** | Secret GTA VI / Vice City theme (`Jason Duval` / `Lucia Caminos`), Miami palette, BuckMe coins/bubbles & gradient students icon · [PR #27](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/27) · [Issue #26](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/26) | [Open](proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/README.md) |
+| **EduTycoon — Next-Gen Campus Rework** | 60 FPS zoom-out optimization, 1:1 drag + analytical fling, zero black void, *The Sims 3*-style terrain/trees/fences & Vice City gradient grass · [PR #29](https://github.com/JulioCesarCaballero/EDU_Tycoon/pull/29) · [Issue #28](https://github.com/JulioCesarCaballero/EDU_Tycoon/issues/28) | [Open](proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/README.md) |
 
-<p>
-  <img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/02_modal_dinero.jpg" width="220" loading="lazy" alt="EduTycoon: Money info modal and top-left HUD">
-  <img src="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/01_vice_city_buckme_burbujas.jpg" width="220" loading="lazy" alt="EduTycoon: Vice City Easter Egg and BuckMe bubbles">
-  <img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/01_monedas_volando_hud.jpg" width="220" loading="lazy" alt="EduTycoon: Flying coins collection into HUD">
-</p>
+<table>
+  <tr>
+    <th colspan="3" align="center">🪙 1. Interactive HUD &amp; Coin Flight (PR #25)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/01_monedas_volando_hud.jpg" width="230" loading="lazy" alt="EduTycoon: Flying coins into HUD"><br><sub>Flying coins &amp; HUD bounce</sub></td>
+    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/02_modal_dinero.jpg" width="230" loading="lazy" alt="EduTycoon: Money info modal"><br><sub>Money &amp; Finances modal</sub></td>
+    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-interactive-hud/docs/img/04_modal_reputacion.jpg" width="230" loading="lazy" alt="EduTycoon: Reputation modal"><br><sub>Reactive Reputation modal</sub></td>
+  </tr>
+  <tr>
+    <th colspan="3" align="center">🌴 2. Vice City Easter Egg Theme (PR #27)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/01_vice_city_buckme_burbujas.jpg" width="230" loading="lazy" alt="EduTycoon: Vice City BuckMe bubbles"><br><sub>BuckMe bubbles &amp; gradient grass</sub></td>
+    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/02_vice_city_recoleccion_buckme.jpg" width="230" loading="lazy" alt="EduTycoon: Vice City BuckMe collection"><br><sub>BuckMe collection popup</sub></td>
+    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-vice-city-easter-egg/docs/img/03_buckme_currency.png" width="110" loading="lazy" alt="EduTycoon: BuckMe currency icon"><br><sub>BuckMe currency asset</sub></td>
+  </tr>
+  <tr>
+    <th colspan="3" align="center">🚀 3. Next-Gen 60 FPS Campus Rework (PR #29)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/docs/img/01_antes_fondo_negro.jpg" width="230" loading="lazy" alt="EduTycoon: Before black void"><br><sub>Before: black void &amp; lag</sub></td>
+    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/docs/img/02_despues_terreno_sims3.jpg" width="230" loading="lazy" alt="EduTycoon: After Sims 3 terrain"><br><sub>After: <i>Sims 3</i> terrain &amp; 60 FPS</sub></td>
+    <td align="center"><img src="proyectos/ManuelAAM/edutycoon-next-gen-campus-rework/docs/img/03_edificios_cercas_sims3.jpg" width="230" loading="lazy" alt="EduTycoon: Enlarged buildings and white fences"><br><sub>Enlarged buildings &amp; white fences</sub></td>
+  </tr>
+</table>
 
-<p>
-  <a href="https://youtu.be/izY2RKLvMDo"><img src="https://i.ytimg.com/vi/izY2RKLvMDo/mqdefault.jpg" width="220" loading="lazy" alt="EduTycoon Vice City Easter Egg YouTube demo"></a>
-  <a href="https://youtu.be/EXZPWsRJTgE"><img src="https://i.ytimg.com/vi/EXZPWsRJTgE/mqdefault.jpg" width="220" loading="lazy" alt="EduTycoon 60 FPS Rework & Interactive HUD YouTube demo"></a>
-</p>
-
-Videos: [Vice City Easter Egg (YouTube)](https://youtu.be/izY2RKLvMDo) · [60 FPS Rework, Interactive HUD &amp; Floating Bubbles (YouTube)](https://youtu.be/EXZPWsRJTgE)
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <a href="https://youtu.be/izY2RKLvMDo"><img src="https://i.ytimg.com/vi/izY2RKLvMDo/mqdefault.jpg" width="240" loading="lazy" alt="EduTycoon Vice City Easter Egg YouTube demo"></a><br>
+        <a href="https://youtu.be/izY2RKLvMDo"><img src="https://img.shields.io/badge/▶_Vice_City_Easter_Egg-7B208F?style=for-the-badge&logo=youtube&logoColor=white" alt="Vice City Video"></a>
+      </td>
+      <td align="center">
+        <a href="https://youtu.be/EXZPWsRJTgE"><img src="https://i.ytimg.com/vi/EXZPWsRJTgE/mqdefault.jpg" width="240" loading="lazy" alt="EduTycoon 60 FPS Rework & Interactive HUD YouTube demo"></a><br>
+        <a href="https://youtu.be/EXZPWsRJTgE"><img src="https://img.shields.io/badge/▶_60_FPS_Rework_%26_HUD-2ea44f?style=for-the-badge&logo=youtube&logoColor=white" alt="60 FPS Rework Video"></a>
+      </td>
+    </tr>
+  </table>
+</div>
 
 </details>
 
