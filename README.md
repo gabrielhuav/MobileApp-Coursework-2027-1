@@ -40,18 +40,110 @@ Course materials and student portfolio for **Native Mobile Application Developme
 </details>
 
 <details>
-<summary><b>Gera120312</b> · Freedom Knight · POW · Torre Pixel</summary>
+<summary><b>Gera120312</b> · ⚔️ Freedom Knight · 🏫 POW · 🗼 Torre Pixel</summary>
 <br>
 
-| Project | What is submitted | Page |
-|---|---|---|
-| Freedom Knight | Story Mode, Shadow Guardian boss and inventory (Godot 4.6.3) · [PR #6](https://github.com/gabrielhuav/Freedom-Knight/pull/6) · [PR #10](https://github.com/gabrielhuav/Freedom-Knight/pull/10) | [Open](proyectos/Gera120312/freedom-knight/README.md) |
-| Politécnico Open World | HUD attack-hint fix (Android/KMP) · [PR #161](https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161) | [Open](proyectos/Gera120312/politecnico-open-world/README.md) |
-| Torre Pixel | Individual Flutter and Flame game, source code included | [Open](proyectos/Gera120312/torre-pixel/README.md) |
+<p align="center"><img src="proyectos/Gera120312/docs/img/banner.svg" width="100%" alt="Gera120312 · DAMN 2027-1 portfolio"></p>
+<p align="center"><img src="https://img.shields.io/badge/Projects-3-7B4BC4?style=for-the-badge" alt="Projects: 3"> <img src="https://img.shields.io/badge/Merged%20contributions-3-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="Merged contributions: 3"> <img src="https://img.shields.io/badge/Narrated%20videos-2-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Narrated videos: 2"> <img src="https://img.shields.io/badge/Tested%20on-physical%20Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Tested on: physical Android"></p>
+<p align="center"><b>Individual work</b> · two team games and one game of my own, all tested on an OPPO CPH2791 phone (Android 16).</p>
+<br>
 
-<img src="proyectos/Gera120312/freedom-knight/docs/img/historia_08_guardian_sombras.jpg" width="200" loading="lazy" alt="Freedom Knight: Shadow Guardian">
-<img src="proyectos/Gera120312/politecnico-open-world/docs/img/03_despues_espanol.jpg" width="200" loading="lazy" alt="POW: corrected HUD hint">
-<img src="proyectos/Gera120312/torre-pixel/docs/img/01_menu.jpg" width="200" loading="lazy" alt="Torre Pixel: main menu">
+<h3 align="center">⚔️ Freedom Knight</h3>
+<p align="center"><sub>Godot team action game for Android · <a href="https://github.com/gabrielhuav/Freedom-Knight">Repository</a> · <a href="proyectos/Gera120312/freedom-knight/README.md">Project page</a></sub></p>
+<p align="center"><img src="https://img.shields.io/badge/Godot-4.6.3-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot: 4.6.3"> <img src="https://img.shields.io/badge/GDScript-shader-355570?style=for-the-badge" alt="GDScript: shader"> <img src="https://img.shields.io/badge/Android-Google%20Play-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white" alt="Android: Google Play"></p>
+
+<table align="center">
+<tr>
+<td width="320" align="center" valign="middle">
+<a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/mqdefault.jpg" width="300" loading="lazy" alt="Freedom Knight narrated video"></a>
+<br>
+<sub>▶️ <a href="https://youtu.be/pWk3d_x1iHk"><b>Watch the narrated video (12:13)</b></a></sub>
+</td>
+<td valign="middle">
+<sub>2D action game · Godot 4.6.3 · GDScript · version published on Google Play</sub>
+<br><br>
+I built the game's <b>Story Mode</b> and a <b>progression system</b>: a mid-game boss, enemy loot and an inventory with equipment. Both features are now in <code>main</code>.
+<br><br>
+<b>29 commits · +5,045 lines · 61 files · 2 features merged</b>
+</td>
+</tr>
+</table>
+<br>
+
+<h4 align="center">📖 Story Mode</h4>
+<p align="center"><a href="https://github.com/gabrielhuav/Freedom-Knight/pull/10"><img src="https://img.shields.io/badge/Pull%20request-%2310-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #10"></a> → <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/12"><img src="https://img.shields.io/badge/Merged%20in-%2312-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Merged in: #12"></a></p>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_aldric.jpg" width="280" loading="lazy" alt="Chapter 1: the ally Aldric guides the knight"><br><sub>Chapter 1: the ally Aldric guides the knight</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_lava.jpg" width="280" loading="lazy" alt="Chapter 3: fire map with shader lava"><br><sub>Chapter 3: fire map with shader lava</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_dragon.jpg" width="280" loading="lazy" alt="Final boss: the dragon Ascuarión"><br><sub>Final boss: the dragon Ascuarión</sub></td></tr></table>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top"><b>✨ What I added</b><br><br>Three chapters with an intro cinematic, dialogue and objectives: <i>La aldea en ruinas</i>, <i>Las Tierras Oscuras</i> and <i>Las Tierras de Fuego</i>. The ally Aldric guides the player, animated goblins arrive in waves and each chapter ends with a boss: Grukk, the Shadow Guardian and the dragon Ascuarión, who calls reinforcements at half health. Every enemy drops <b>gold</b> to spend on potions in two shops. The fire map draws its lava with a <b>custom shader</b> (soft edges, glow and embers) instead of square tiles. I also fixed the intro <i>Skip</i> button.</td>
+<td width="50%" valign="top"><b>🎯 Why it matters</b><br><br>Before, Freedom Knight had no story, only Arcade, Boss Rush and multiplayer rounds. Story Mode gives the player goals, a reason to keep playing and saved progress per chapter. Gold and potions add a decision before every fight, and the shader turns a blocky map into one of the game's most striking scenes.</td>
+</tr>
+</table>
+<br>
+
+<h4 align="center">👻 Shadow Guardian and inventory</h4>
+<p align="center"><a href="https://github.com/gabrielhuav/Freedom-Knight/pull/6"><img src="https://img.shields.io/badge/Pull%20request-%236-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #6"></a> → <a href="https://github.com/gabrielhuav/Freedom-Knight/pull/2"><img src="https://img.shields.io/badge/Merged%20in-%232-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Merged in: #2"></a></p>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_guardian.jpg" width="280" loading="lazy" alt="Shadow Guardian, a two-phase boss"><br><sub>Shadow Guardian, a two-phase boss</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_botin.jpg" width="280" loading="lazy" alt="Equipment dropped by enemies"><br><sub>Equipment dropped by enemies</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/freedom-knight/docs/img/catalogo_inventario.jpg" width="280" loading="lazy" alt="12-slot backpack with equipped items"><br><sub>12-slot backpack with equipped items</sub></td></tr></table>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top"><b>✨ What I added</b><br><br>A <b>two-phase boss</b> with its own animated sprite sheet and a telegraphed shadow wave, added to Arcade and Boss Rush. Enemies now drop <b>equipment</b> that the knight picks up into a <b>12-slot backpack</b> (key <b>I</b> or the on-screen button). Four items, two swords and two armors, add attack or defense when equipped, and the inventory is saved with the game. Loot is disabled in multiplayer until it can be synchronized.</td>
+<td width="50%" valign="top"><b>🎯 Why it matters</b><br><br>Defeating enemies used to give nothing but points. Loot rewards every fight, equipment makes the knight stronger over time, and the Guardian gives Arcade a real mid-game challenge. The work was merged through PR #2, which keeps my 25 commits.</td>
+</tr>
+</table>
+<br>
+
+---
+
+<h3 align="center">🏫 Politécnico Open World</h3>
+<p align="center"><sub>Kotlin Multiplatform team game · <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld">Repository</a> · <a href="proyectos/Gera120312/politecnico-open-world/README.md">Project page</a></sub></p>
+<p align="center"><img src="https://img.shields.io/badge/Kotlin-Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin: Multiplatform"> <img src="https://img.shields.io/badge/Android-API%2037-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android: API 37"> <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/pull/161"><img src="https://img.shields.io/badge/Pull%20request-%23161-6C1D45?style=for-the-badge&logo=github&logoColor=white" alt="Pull request: #161"></a></p>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/antes_hud_marcado.jpg" width="420" loading="lazy" alt="Before: the HUD said “hold Y” to attack"><br><sub>Before: the HUD said “hold Y” to attack</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/politecnico-open-world/docs/img/portada.jpg" width="420" loading="lazy" alt="After: “press B to attack”"><br><sub>After: “press B to attack”</sub></td></tr></table>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top"><b>✨ What I added</b><br><br>My commit <a href="https://github.com/gabrielhuav/PolitecnicoOpenWorld/commit/812a945"><code>812a945</code></a> corrects the attack hint in the Spanish and English string resources. I tracked it end to end: fork issue, branch, QA matrix with 6 cases, local build, tests, KMP naming checks and detekt, and an approving review by @EsaulTellez. The maintainer then extended the PR with context-aware hints, instrumented tests and a CI fix before merging it.</td>
+<td width="50%" valign="top"><b>🎯 Why it matters</b><br><br>In story mode the HUD told players to <b>hold Y</b> to attack, but Y opens the menu and <b>B</b> attacks, so new players could not fight. The hint now matches the real control in both languages.</td>
+</tr>
+</table>
+<br>
+
+---
+
+<h3 align="center">🗼 Torre Pixel</h3>
+<p align="center"><sub>Individual Flutter + Flame game for Android · <a href="https://github.com/Gera120312/AplicacionesMoviles_ESCOM/tree/main/TorrePixel">Repository</a> · <a href="proyectos/Gera120312/torre-pixel/README.md">Project page</a></sub></p>
+<p align="center"><img src="https://img.shields.io/badge/Flutter-3.47-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter: 3.47"> <img src="https://img.shields.io/badge/Flame-1.38-FF6F00?style=for-the-badge" alt="Flame: 1.38"> <img src="https://img.shields.io/badge/Sensor-accelerometer-8E44AD?style=for-the-badge" alt="Sensor: accelerometer"> <img src="https://img.shields.io/badge/Android-16-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android: 16"></p>
+
+<table align="center">
+<tr>
+<td width="320" align="center" valign="middle">
+<a href="https://youtu.be/3xWv-lUZhpg"><img src="https://i.ytimg.com/vi/3xWv-lUZhpg/mqdefault.jpg" width="300" loading="lazy" alt="Torre Pixel narrated video"></a>
+<br>
+<sub>▶️ <a href="https://youtu.be/3xWv-lUZhpg"><b>Watch the narrated video (2:34)</b></a></sub>
+</td>
+<td valign="middle">
+<sub>Vertical platformer · Flutter 3.47 · Flame · sensors_plus · shared_preferences</sub>
+<br><br>
+A pixel-art climber controlled by <b>tilting the phone</b>. The character jumps on its own and the player steers it up a tower that reaches space. Design, code, art and testing are mine.
+<br><br>
+<b>1,921 lines of Dart · 7 skins · 4 platform types · sprites drawn in code</b>
+</td>
+</tr>
+</table>
+<br>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Gera120312/torre-pixel/docs/img/02_tienda.jpg" width="200" loading="lazy" alt="Skin shop"><br><sub>Skin shop</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/torre-pixel/docs/img/07_murcielago_resorte.jpg" width="200" loading="lazy" alt="Bat and spring at 150 m"><br><sub>Bat and spring at 150 m</sub></td><td align="center" valign="top"><img src="proyectos/Gera120312/torre-pixel/docs/img/10_nuevo_record.jpg" width="200" loading="lazy" alt="New high score"><br><sub>New high score</sub></td></tr></table>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top"><b>✨ What I added</b><br><br>Accelerometer control with a <b>low-pass filter</b> and a <b>dead zone</b>, screen wrap-around and automatic jumps. Four platforms (grass, moving metal, breakable wood and springs), bats from 150 m, rising difficulty and a sky that turns from day to sunset to space. A coin shop sells 7 skins; coins, skins and the high score persist with <code>shared_preferences</code>. Haptics and an automatic pause when the app goes to the background.</td>
+<td width="50%" valign="top"><b>🎯 Why it matters</b><br><br>It applies the sensor topics of Unit IV to a complete game: the filter and dead zone make tilting feel smooth instead of jittery. Every sprite is drawn in code from pixel matrices, so the game needs no sprite images and its full source code is included here.</td>
+</tr>
+</table>
 
 </details>
 

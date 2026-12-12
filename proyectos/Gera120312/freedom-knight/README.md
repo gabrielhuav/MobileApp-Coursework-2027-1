@@ -4,7 +4,9 @@
 **Mi fork:** [Gera120312/Freedom-Knight](https://github.com/Gera120312/Freedom-Knight)
 **Aportación:** individual (Gerardo Rendón Bibiano, [@Gera120312](https://github.com/Gera120312))
 
-**Video narrado de evidencia:** [Aportaciones al juego de Freedom Knight](https://youtu.be/pWk3d_x1iHk), versión descargada de Google Play. Ver los capítulos del video en la sección [Evidencias](#evidencias--evidence).
+<a href="https://youtu.be/pWk3d_x1iHk"><img src="https://i.ytimg.com/vi/pWk3d_x1iHk/hqdefault.jpg" width="420" alt="Video narrado: Aportaciones al juego de Freedom Knight"></a>
+
+**▶ [Video narrado de evidencia](https://youtu.be/pWk3d_x1iHk)** (12:13), grabado con la versión descargada de Google Play. Los enlaces a cada capítulo del video están en la sección [Evidencias](#evidencias--evidence).
 
 ## Español
 
