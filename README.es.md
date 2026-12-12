@@ -402,8 +402,17 @@ Una instrucción o comando de voz se convierte en acciones reales en el teléfon
 | Five Nights at ESCOM | Noche 4 en GameMaker con General Tecla, la caja musical y la alucinación TE VEO · [PR #14](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/14) | [Ver](proyectos/Alexis177/five-nights-at-escom/README.md) |
 | Agenda IA | Borrado de eventos desde el calendario y el agente en Android nativo · [PR #6](https://github.com/jesusGoliat/Agenda_AI/pull/6) | [Ver](proyectos/Alexis177/agenda-ia/README.md) |
 
-<a href="https://youtu.be/nCzuX3dvS1w"><img src="https://i.ytimg.com/vi/nCzuX3dvS1w/mqdefault.jpg" width="200" loading="lazy" alt="Video de Five Nights at ESCOM"></a>
-<a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="200" loading="lazy" alt="Video de Agenda IA"></a>
+<h3 align="center">Five Nights at ESCOM — Inicio de la Noche 4</h3>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/01-menu.jpg" width="280" loading="lazy" alt="Noche 4 en el menú principal"><br><sub>Noche 4 en el menú principal</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/02-tarjeta.jpg" width="280" loading="lazy" alt="Tarjeta de bienvenida"><br><sub>Tarjeta de bienvenida</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/03-intruso-cam01.jpg" width="280" loading="lazy" alt="El Intruso en CAM 01"><br><sub>El Intruso en CAM 01</sub></td></tr></table>
+
+<h3 align="center">General Tecla — Caja musical y derrota</h3>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/04-caja-musical.jpg" width="210" loading="lazy" alt="Vista trasera y caja musical"><br><sub>Vista trasera y caja musical</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/05-general-tecla-carga-baja.jpg" width="210" loading="lazy" alt="General Tecla con la carga baja"><br><sub>General Tecla con la carga baja</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/06-screamer.jpg" width="210" loading="lazy" alt="Susto al agotarse la carga"><br><sub>Susto al agotarse la carga</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/07-game-over.jpg" width="210" loading="lazy" alt="Pantalla de derrota"><br><sub>Pantalla de derrota</sub></td></tr></table>
+
+<h3 align="center">Agenda IA — Capturas del equipo</h3>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-historial.png" width="170" loading="lazy" alt="Plan del agente con confirmación"><br><sub>Plan del agente con confirmación</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-plan.png" width="170" loading="lazy" alt="Historial del agente"><br><sub>Historial del agente</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-recordatorio.png" width="170" loading="lazy" alt="Propuesta de recordatorio"><br><sub>Propuesta de recordatorio</sub></td></tr></table>
 
 </details>
 

@@ -444,8 +444,17 @@ Videos: [EduTycoon](https://www.youtube.com/watch?v=ciAIxBPqX8M) · [ESCOM Tycoo
 | Five Nights at ESCOM | Night 4 in GameMaker with General Tecla, the music box and the TE VEO hallucination · [PR #14](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/14) | [Open](proyectos/Alexis177/five-nights-at-escom/README.md) |
 | Agenda IA | Calendar-event deletion from the Calendar screen and the agent in native Android · [PR #6](https://github.com/jesusGoliat/Agenda_AI/pull/6) | [Open](proyectos/Alexis177/agenda-ia/README.md) |
 
-<a href="https://youtu.be/nCzuX3dvS1w"><img src="https://i.ytimg.com/vi/nCzuX3dvS1w/mqdefault.jpg" width="200" loading="lazy" alt="Five Nights at ESCOM video"></a>
-<a href="https://www.youtube.com/watch?v=wlpjtbnskVs"><img src="https://i.ytimg.com/vi/wlpjtbnskVs/mqdefault.jpg" width="200" loading="lazy" alt="Agenda IA video"></a>
+<h3 align="center">Five Nights at ESCOM — Start of Night 4</h3>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/01-menu.jpg" width="280" loading="lazy" alt="Night 4 in the main menu"><br><sub>Night 4 in the main menu</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/02-tarjeta.jpg" width="280" loading="lazy" alt="Opening note"><br><sub>Opening note</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/03-intruso-cam01.jpg" width="280" loading="lazy" alt="Intruso in CAM 01"><br><sub>Intruso in CAM 01</sub></td></tr></table>
+
+<h3 align="center">General Tecla — Music box and defeat</h3>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/04-caja-musical.jpg" width="210" loading="lazy" alt="Rear view and music box"><br><sub>Rear view and music box</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/05-general-tecla-carga-baja.jpg" width="210" loading="lazy" alt="General Tecla at low charge"><br><sub>General Tecla at low charge</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/06-screamer.jpg" width="210" loading="lazy" alt="Jumpscare at zero charge"><br><sub>Jumpscare at zero charge</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/five-nights-at-escom/docs/img/07-game-over.jpg" width="210" loading="lazy" alt="Game Over"><br><sub>Game Over</sub></td></tr></table>
+
+<h3 align="center">Agenda IA — Team screenshots</h3>
+
+<table align="center"><tr><td align="center" valign="top"><img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-historial.png" width="170" loading="lazy" alt="Agent plan with confirmation"><br><sub>Agent plan with confirmation</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-plan.png" width="170" loading="lazy" alt="Agent history"><br><sub>Agent history</sub></td><td align="center" valign="top"><img src="proyectos/Alexis177/agenda-ia/docs/img/agenda-recordatorio.png" width="170" loading="lazy" alt="Reminder proposal"><br><sub>Reminder proposal</sub></td></tr></table>
 
 </details>
 
