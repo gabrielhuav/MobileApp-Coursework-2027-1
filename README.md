@@ -435,6 +435,16 @@ Captures:
 Videos: [EduTycoon](https://www.youtube.com/watch?v=ciAIxBPqX8M) · [ESCOM Tycoon](https://www.youtube.com/watch?v=mmUcXaHatBA) · [POW QA](https://github.com/BrandonVel47/Examen1-POW-QA)
 </details>
 
+<details>
+<summary><b>jony-cr26</b> · Five Nights At ESCOM</summary>
+<br>
+
+| Project | What is submitted | Page |
+|---|---|---|
+| Five Nights At ESCOM | Add General Tecla as a new character with a music box winding mechanic in Nights 1 and 2 · [integrated PR #15](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/15) | [Open](proyectos/ChavezRomeroJonathan/README.md)
+
+</details>
+
 ## Course repositories and student portfolios
 
 | Course or resource | Public repositories |
