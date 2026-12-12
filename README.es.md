@@ -123,7 +123,11 @@ La [Actividad 6. Entrega final de proyectos por fork](ACTIVIDAD_06.md) correspon
   </tr>
 </table>
 
+<br>
+<hr>
+
 <div align="center">
+  <h4>🎬 Videos Demostrativos (YouTube)</h4>
   <table>
     <tr>
       <td align="center">

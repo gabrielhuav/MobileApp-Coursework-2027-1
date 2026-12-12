@@ -142,7 +142,11 @@ Videos: [Lexi (Angelricardotgc)](https://youtu.be/zM1knQq__Vo) · [POW (Angelric
   </tr>
 </table>
 
+<br>
+<hr>
+
 <div align="center">
+  <h4>🎬 Video Demonstrations (YouTube)</h4>
   <table>
     <tr>
       <td align="center">
