@@ -44,3 +44,18 @@ https://github.com/gabrielhuav/Freedom-Knight
 ### Pull Requests
 - https://github.com/gabrielhuav/Freedom-Knight/pull/4
 - https://github.com/gabrielhuav/Freedom-Knight/pull/3
+
+
+---
+
+## Evidencias / Evidence
+
+### Captura 1. Gameplay / Gameplay
+![Gameplay](docs/img/gameplay_freedom.png)
+
+### Captura 2. Aviso de vida llena / Full health notification
+![Aviso de vida llena](docs/img/freedom.png)
+
+### Captura 3. QA
+![QA](QA_freedom.png)
+
