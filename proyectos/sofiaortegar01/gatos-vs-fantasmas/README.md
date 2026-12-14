@@ -87,7 +87,7 @@ Original repository: https://github.com/DiegxMG/GvF
 ## Evidencias / Evidence
 
 ### Captura 1. Pantalla principal / Main screen
-![Pantalla principal](docs/img/principal.png)
+![Pantalla principal](docs/img/principal_gvf.png)
 
 ### Captura 2. Menús / Menus
 ![Menús](docs/img/menu_gvf.png)
